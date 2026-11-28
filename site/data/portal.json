@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T16:22:58.508Z",
+  "generatedAt": "2026-11-28T17:40:40.426Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-11-28T16:22:58.508Z",
-      "attemptedAt": "2026-11-28T16:22:58.002Z",
+      "checkedAt": "2026-11-28T17:40:39.329Z",
+      "attemptedAt": "2026-11-28T17:40:37.829Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-11-28T16:22:58.420Z",
-      "attemptedAt": "2026-11-28T16:22:58.031Z",
+      "checkedAt": "2026-11-28T17:40:40.426Z",
+      "attemptedAt": "2026-11-28T17:40:37.872Z",
       "data": {
         "items": [
           {
@@ -806,28 +806,39 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-11-28T16:22:58.170Z",
-      "attemptedAt": "2026-11-28T16:22:58.032Z",
+      "checkedAt": "2026-11-28T17:40:38.819Z",
+      "attemptedAt": "2026-11-28T17:40:37.873Z",
       "data": {
         "items": [
           {
-            "title": "蔡易餘當選嘉義縣長　謙稱翁章梁5星級施政助攻",
-            "url": "https://www.cna.com.tw/news/aloc/202611280205.aspx",
-            "publishedAt": "2026-11-28T14:19:15.000Z",
+            "title": "彰化縣議員選舉結果揭曉　國民黨26席穩居最大黨",
+            "url": "https://www.cna.com.tw/news/aloc/202611280245.aspx",
+            "publishedAt": "2026-11-28T15:51:44.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "嘉義市",
-              "嘉義縣"
+              "彰化縣"
             ]
           },
           {
-            "title": "鍾東錦打破派系藩籬　企業思維靈活治理贏得連任",
-            "url": "https://www.cna.com.tw/news/aloc/202611280195.aspx",
-            "publishedAt": "2026-11-28T14:01:54.000Z",
+            "title": "苗栗縣議會仍藍大於綠　竹南曾玟學、頭份葉忠倫勝選",
+            "url": "https://www.cna.com.tw/news/aloc/202611280242.aspx",
+            "publishedAt": "2026-11-28T15:43:38.000Z",
             "source": "中央通訊社",
             "category": "地方",
-            "counties": []
+            "counties": [
+              "苗栗縣"
+            ]
+          },
+          {
+            "title": "台北市議員秦慧珠鍾小平落選　藍綠皆未過半、民眾黨6席全上",
+            "url": "https://www.cna.com.tw/news/aloc/202611280235.aspx",
+            "publishedAt": "2026-11-28T15:16:22.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺北市"
+            ]
           }
         ]
       }
@@ -836,8 +847,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-11-28T16:22:58.183Z",
-      "attemptedAt": "2026-11-28T16:22:58.033Z",
+      "checkedAt": "2026-11-28T17:40:38.823Z",
+      "attemptedAt": "2026-11-28T17:40:37.874Z",
       "data": {
         "items": [
           {
@@ -1000,6 +1011,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-11-28T16:22:58.002Z"
+    "attemptedAt": "2026-11-28T17:40:37.829Z"
   }
 }
