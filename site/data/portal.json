@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T12:29:39.806Z",
+  "generatedAt": "2026-11-29T12:34:48.417Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-11-29T12:29:39.806Z",
-      "attemptedAt": "2026-11-29T12:29:35.629Z",
+      "checkedAt": "2026-11-29T12:34:47.482Z",
+      "attemptedAt": "2026-11-29T12:34:46.723Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-11-29T12:29:39.778Z",
-      "attemptedAt": "2026-11-29T12:29:35.671Z",
+      "checkedAt": "2026-11-29T12:34:48.417Z",
+      "attemptedAt": "2026-11-29T12:34:46.790Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,20 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-11-29T12:29:39.142Z",
-      "attemptedAt": "2026-11-29T12:29:35.673Z",
+      "checkedAt": "2026-11-29T12:34:47.131Z",
+      "attemptedAt": "2026-11-29T12:34:46.793Z",
       "data": {
         "items": [
+          {
+            "title": "張峻聲請驗票花蓮地院將查封344個票匭　游淑貞：尊重民主機制",
+            "url": "https://www.cna.com.tw/news/aloc/202611290159.aspx",
+            "publishedAt": "2026-11-29T11:22:51.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "花蓮縣"
+            ]
+          },
           {
             "title": "海洋國際舞蹈藝術節高雄登場　7國舞蹈團隊交流",
             "url": "https://www.cna.com.tw/news/ahel/202611290154.aspx",
@@ -831,12 +841,14 @@
             ]
           },
           {
-            "title": "曾玟學入主頭份、葉忠倫攻克竹南　反映世代更迭傳統派系失靈",
+            "title": "曾玟學入主苗栗頭份、葉忠倫攻克竹南　反映世代更迭傳統派系失靈",
             "url": "https://www.cna.com.tw/news/aloc/202611290138.aspx",
             "publishedAt": "2026-11-29T09:24:04.000Z",
             "source": "中央通訊社",
             "category": "地方",
-            "counties": []
+            "counties": [
+              "苗栗縣"
+            ]
           },
           {
             "title": "高雄鼓山登革熱群聚增1例　30日設置擴大採檢站",
@@ -925,14 +937,6 @@
             "counties": [
               "宜蘭縣"
             ]
-          },
-          {
-            "title": "謝國樑連任「小內閣」可能調整  童子瑋先沉澱謝票",
-            "url": "https://www.cna.com.tw/news/aloc/202611290092.aspx",
-            "publishedAt": "2026-11-29T06:09:21.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
           }
         ]
       }
@@ -941,8 +945,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-11-29T12:29:39.288Z",
-      "attemptedAt": "2026-11-29T12:29:35.674Z",
+      "checkedAt": "2026-11-29T12:34:47.129Z",
+      "attemptedAt": "2026-11-29T12:34:46.795Z",
       "data": {
         "items": [
           {
@@ -1104,6 +1108,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-11-29T12:29:35.628Z"
+    "attemptedAt": "2026-11-29T12:34:46.723Z"
   }
 }
