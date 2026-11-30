@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T11:53:38.495Z",
+  "generatedAt": "2026-11-30T13:22:21.545Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-11-30T11:53:38.495Z",
-      "attemptedAt": "2026-11-30T11:53:37.121Z",
+      "checkedAt": "2026-11-30T13:22:21.545Z",
+      "attemptedAt": "2026-11-30T13:22:19.961Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-11-30T11:53:37.851Z",
-      "attemptedAt": "2026-11-30T11:53:37.159Z",
+      "checkedAt": "2026-11-30T13:22:21.287Z",
+      "attemptedAt": "2026-11-30T13:22:20.008Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,20 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-11-30T11:53:37.637Z",
-      "attemptedAt": "2026-11-30T11:53:37.160Z",
+      "checkedAt": "2026-11-30T13:22:20.805Z",
+      "attemptedAt": "2026-11-30T13:22:20.010Z",
       "data": {
         "items": [
+          {
+            "title": "遭控爬屋拆同黨候選人布條  中市議員：想插自己旗幟",
+            "url": "https://www.cna.com.tw/news/aloc/202611300273.aspx",
+            "publishedAt": "2026-11-30T11:49:03.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺中市"
+            ]
+          },
           {
             "title": "苗縣加碼教保員福利　兼任行政績優每學期最高獎勵6千元",
             "url": "https://www.cna.com.tw/news/aloc/202611300252.aspx",
@@ -950,16 +960,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "桃園919家工廠完成危險物品申報　違規最高罰500萬",
-            "url": "https://www.cna.com.tw/news/aloc/202611300125.aspx",
-            "publishedAt": "2026-11-30T06:31:40.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "桃園市"
-            ]
           }
         ]
       }
@@ -968,10 +968,26 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-11-30T11:53:37.635Z",
-      "attemptedAt": "2026-11-30T11:53:37.162Z",
+      "checkedAt": "2026-11-30T13:22:20.803Z",
+      "attemptedAt": "2026-11-30T13:22:20.011Z",
       "data": {
         "items": [
+          {
+            "title": "菲律賓台資水上樂園耶誕樹剪綵  結合公益盼推廣觀光",
+            "url": "https://www.cna.com.tw/news/ahel/202611300259.aspx",
+            "publishedAt": "2026-11-30T11:02:33.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "健保放寬7項自體免疫疾病藥物給付　克隆氏症、乾癬在列",
+            "url": "https://www.cna.com.tw/news/ahel/202611300241.aspx",
+            "publishedAt": "2026-11-30T10:04:53.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "高鐵新世代列車正線測試 時速300公里達標",
             "url": "https://www.cna.com.tw/news/ahel/202611300231.aspx",
@@ -1053,58 +1069,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "輕航機4月墜雲林虎尾農田　運安會：駕駛未持有操作證",
-            "url": "https://www.cna.com.tw/news/ahel/202611300097.aspx",
-            "publishedAt": "2026-11-30T05:20:39.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "雲林縣"
-            ]
-          },
-          {
-            "title": "桃園農改場輔導筍農機械化管理　降低80%人力工時",
-            "url": "https://www.cna.com.tw/news/ahel/202611300060.aspx",
-            "publishedAt": "2026-11-30T03:38:14.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "桃園市"
-            ]
-          },
-          {
-            "title": "學齡前視力篩檢擴至13縣市　逾3.5萬名大班兒童受惠",
-            "url": "https://www.cna.com.tw/news/ahel/202611300057.aspx",
-            "publishedAt": "2026-11-30T03:34:08.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "衛福部12月新制　健康幣兌換、取消C肝新藥再治療限制",
-            "url": "https://www.cna.com.tw/news/ahel/202611300056.aspx",
-            "publishedAt": "2026-11-30T03:33:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台鐵板橋-樹林間鋼軌斷裂　列車一度延誤",
-            "url": "https://www.cna.com.tw/news/ahel/202611300041.aspx",
-            "publishedAt": "2026-11-30T03:21:34.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "全家便利商店12/1起可辦災保　增逾4400據點",
-            "url": "https://www.cna.com.tw/news/ahel/202611300037.aspx",
-            "publishedAt": "2026-11-30T03:03:26.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1112,6 +1076,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-11-30T11:53:37.121Z"
+    "attemptedAt": "2026-11-30T13:22:19.961Z"
   }
 }
