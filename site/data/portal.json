@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T16:29:25.115Z",
+  "generatedAt": "2026-12-03T19:55:52.499Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-03T16:29:24.719Z",
-      "attemptedAt": "2026-12-03T16:29:23.871Z",
+      "checkedAt": "2026-12-03T19:55:52.390Z",
+      "attemptedAt": "2026-12-03T19:55:51.386Z",
       "data": {
         "counties": [
           {
@@ -787,10 +787,18 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-03T16:29:25.115Z",
-      "attemptedAt": "2026-12-03T16:29:23.904Z",
+      "checkedAt": "2026-12-03T19:55:52.499Z",
+      "attemptedAt": "2026-12-03T19:55:51.427Z",
       "data": {
         "items": [
+          {
+            "title": "12/04 02:50 發布濃霧特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612040250",
+            "publishedAt": "2026-12-03T18:50:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
           {
             "title": "12/03 22:28 發布陸上強風特報",
             "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612032228",
@@ -806,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-03T16:29:24.534Z",
-      "attemptedAt": "2026-12-03T16:29:23.905Z",
+      "checkedAt": "2026-12-03T19:55:51.930Z",
+      "attemptedAt": "2026-12-03T19:55:51.428Z",
       "data": {
         "items": [
           {
@@ -924,8 +932,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-03T16:29:24.356Z",
-      "attemptedAt": "2026-12-03T16:29:23.906Z",
+      "checkedAt": "2026-12-03T19:55:51.836Z",
+      "attemptedAt": "2026-12-03T19:55:51.429Z",
       "data": {
         "items": [
           {
@@ -1062,6 +1070,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-03T16:29:23.871Z"
+    "attemptedAt": "2026-12-03T19:55:51.385Z"
   }
 }
