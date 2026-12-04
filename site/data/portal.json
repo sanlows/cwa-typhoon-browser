@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T08:59:39.958Z",
+  "generatedAt": "2026-12-04T10:13:30.530Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-04T08:59:39.540Z",
-      "attemptedAt": "2026-12-04T08:59:38.477Z",
+      "checkedAt": "2026-12-04T10:13:30.530Z",
+      "attemptedAt": "2026-12-04T10:13:28.401Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-04T08:59:39.958Z",
-      "attemptedAt": "2026-12-04T08:59:38.509Z",
+      "checkedAt": "2026-12-04T10:13:29.636Z",
+      "attemptedAt": "2026-12-04T10:13:28.442Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,64 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-04T08:59:39.017Z",
-      "attemptedAt": "2026-12-04T08:59:38.511Z",
+      "checkedAt": "2026-12-04T10:13:29.208Z",
+      "attemptedAt": "2026-12-04T10:13:28.443Z",
       "data": {
         "items": [
+          {
+            "title": "嘉市建國二村眷村生活文化館第1期完工　12/5舉辦舞台劇",
+            "url": "https://www.cna.com.tw/news/aloc/202612040227.aspx",
+            "publishedAt": "2026-12-04T09:34:03.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "嘉義市"
+            ]
+          },
+          {
+            "title": "卿雲基金會頒進步獎學金  108名國中小學子受惠",
+            "url": "https://www.cna.com.tw/news/aloc/202612040221.aspx",
+            "publishedAt": "2026-12-04T09:26:51.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "謝典霖連任議員於看守所宣誓？彰院：須確定2前提",
+            "url": "https://www.cna.com.tw/news/aloc/202612040219.aspx",
+            "publishedAt": "2026-12-04T09:23:46.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "滲水及路面坑洞　台南東寧地下道12/7起封閉搶修",
+            "url": "https://www.cna.com.tw/news/aloc/202612040201.aspx",
+            "publishedAt": "2026-12-04T09:09:09.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺南市"
+            ]
+          },
+          {
+            "title": "邀老兵重遊舊地　馬祖推主題遊程",
+            "url": "https://www.cna.com.tw/news/ahel/202612040200.aspx",
+            "publishedAt": "2026-12-04T09:07:06.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "連江縣"
+            ]
+          },
+          {
+            "title": "鄭朝方展開全縣謝票　「縣政行前」聽取地方建設需求",
+            "url": "https://www.cna.com.tw/news/aloc/202612040188.aspx",
+            "publishedAt": "2026-12-04T08:30:38.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
           {
             "title": "新北新莊轉運站105億投資　雙捷運串聯38條客運路線",
             "url": "https://www.cna.com.tw/news/aloc/202612040182.aspx",
@@ -913,46 +967,6 @@
             "counties": [
               "臺北市"
             ]
-          },
-          {
-            "title": "角逐高雄正副議長　國民黨推陳麗娜、蔡金晏搭檔",
-            "url": "https://www.cna.com.tw/news/aloc/202612040112.aspx",
-            "publishedAt": "2026-12-04T05:31:55.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "彰化田中鎮代會主席與鎮長夫婿衝突　雙方互告傷害",
-            "url": "https://www.cna.com.tw/news/aloc/202612040096.aspx",
-            "publishedAt": "2026-12-04T04:39:18.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "彰化縣"
-            ]
-          },
-          {
-            "title": "尋找熊本熊和虎將　台南推出美好搜查任務集章",
-            "url": "https://www.cna.com.tw/news/aloc/202612040085.aspx",
-            "publishedAt": "2026-12-04T04:07:54.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺南市"
-            ]
-          },
-          {
-            "title": "議員推持學生證兌換生理用品　北市教育局：擬116年8月實施",
-            "url": "https://www.cna.com.tw/news/aloc/202612040067.aspx",
-            "publishedAt": "2026-12-04T03:31:16.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
           }
         ]
       }
@@ -961,10 +975,60 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-04T08:59:39.019Z",
-      "attemptedAt": "2026-12-04T08:59:38.512Z",
+      "checkedAt": "2026-12-04T10:13:29.210Z",
+      "attemptedAt": "2026-12-04T10:13:28.444Z",
       "data": {
         "items": [
+          {
+            "title": "12/7前白天溫暖偏熱上看33度　9日起北、東部轉濕涼",
+            "url": "https://www.cna.com.tw/news/ahel/202612040218.aspx",
+            "publishedAt": "2026-12-04T09:21:44.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "邀老兵重遊舊地　馬祖推主題遊程",
+            "url": "https://www.cna.com.tw/news/ahel/202612040200.aspx",
+            "publishedAt": "2026-12-04T09:07:06.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "連江縣"
+            ]
+          },
+          {
+            "title": "日本高專年逾千人來台交流　半導體、AI成合作重點",
+            "url": "https://www.cna.com.tw/news/ahel/202612040189.aspx",
+            "publishedAt": "2026-12-04T08:32:41.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "育兒新制子法預告　勞動部：產假滿8週後可提前銷假",
+            "url": "https://www.cna.com.tw/news/ahel/202612040183.aspx",
+            "publishedAt": "2026-12-04T08:26:28.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "高鐵自由座閘門管制常態實施　週末連假超尖峰視人潮啟動",
+            "url": "https://www.cna.com.tw/news/ahel/202612040167.aspx",
+            "publishedAt": "2026-12-04T07:49:54.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "預防中風藥普栓達健保價砍7成　2027年1月初恐缺藥",
+            "url": "https://www.cna.com.tw/news/ahel/202612040164.aspx",
+            "publishedAt": "2026-12-04T07:40:47.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "國道通行費詐騙新手法　遠通電收：勿點擊附連結退費郵件",
             "url": "https://www.cna.com.tw/news/ahel/202612040153.aspx",
@@ -1062,46 +1126,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "威力彩第115097期　頭獎槓龜",
-            "url": "https://www.cna.com.tw/news/ahel/202612030324.aspx",
-            "publishedAt": "2026-12-03T14:05:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "威力彩第115097期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612030310.aspx",
-            "publishedAt": "2026-12-03T12:51:28.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "今彩539第115292期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612030309.aspx",
-            "publishedAt": "2026-12-03T12:45:26.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "雙子座流星雨12/14達極大期　12/24迎8年來最大滿月",
-            "url": "https://www.cna.com.tw/news/ahel/202612030304.aspx",
-            "publishedAt": "2026-12-03T12:25:15.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台灣醫療科技展登場　醫院齊秀智慧黑科技",
-            "url": "https://www.cna.com.tw/news/ahel/202612030295.aspx",
-            "publishedAt": "2026-12-03T12:03:55.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1109,6 +1133,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-04T08:59:38.476Z"
+    "attemptedAt": "2026-12-04T10:13:28.400Z"
   }
 }
