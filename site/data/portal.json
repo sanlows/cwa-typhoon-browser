@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T17:05:25.231Z",
+  "generatedAt": "2026-12-05T18:55:26.327Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-05T17:05:25.230Z",
-      "attemptedAt": "2026-12-05T17:05:24.323Z",
+      "checkedAt": "2026-12-05T18:55:26.110Z",
+      "attemptedAt": "2026-12-05T18:55:25.017Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-05T17:05:25.192Z",
-      "attemptedAt": "2026-12-05T17:05:24.371Z",
+      "checkedAt": "2026-12-05T18:55:26.327Z",
+      "attemptedAt": "2026-12-05T18:55:25.046Z",
       "data": {
         "items": [
           {
@@ -806,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-05T17:05:24.836Z",
-      "attemptedAt": "2026-12-05T17:05:24.372Z",
+      "checkedAt": "2026-12-05T18:55:25.673Z",
+      "attemptedAt": "2026-12-05T18:55:25.046Z",
       "data": {
         "items": [
           {
@@ -987,10 +987,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-05T17:05:24.842Z",
-      "attemptedAt": "2026-12-05T17:05:24.374Z",
+      "checkedAt": "2026-12-05T18:55:25.656Z",
+      "attemptedAt": "2026-12-05T18:55:25.047Z",
       "data": {
         "items": [
+          {
+            "title": "台鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車",
+            "url": "https://www.cna.com.tw/news/ahel/202612060002.aspx",
+            "publishedAt": "2026-12-05T16:36:18.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "台北車站清潔員落軌　台鐵：釐清原因、加強安全管理",
             "url": "https://www.cna.com.tw/news/ahel/202612050224.aspx",
@@ -1131,6 +1139,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-05T17:05:24.322Z"
+    "attemptedAt": "2026-12-05T18:55:25.017Z"
   }
 }
