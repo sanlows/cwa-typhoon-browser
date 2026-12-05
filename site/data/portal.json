@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T00:15:13.582Z",
+  "generatedAt": "2026-12-05T02:01:52.648Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-05T00:15:13.582Z",
-      "attemptedAt": "2026-12-05T00:15:12.041Z",
+      "checkedAt": "2026-12-05T02:01:52.310Z",
+      "attemptedAt": "2026-12-05T02:01:50.848Z",
       "data": {
         "counties": [
           {
@@ -787,27 +787,18 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-05T00:15:13.548Z",
-      "attemptedAt": "2026-12-05T00:15:12.073Z",
+      "checkedAt": "2026-12-05T02:01:52.648Z",
+      "attemptedAt": "2026-12-05T02:01:50.881Z",
       "data": {
-        "items": [
-          {
-            "title": "12/05 05:05 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612050505",
-            "publishedAt": "2026-12-04T21:05:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          }
-        ]
+        "items": []
       }
     },
     "local": {
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-05T00:15:13.210Z",
-      "attemptedAt": "2026-12-05T00:15:12.074Z",
+      "checkedAt": "2026-12-05T02:01:51.855Z",
+      "attemptedAt": "2026-12-05T02:01:50.882Z",
       "data": {
         "items": [
           {
@@ -999,10 +990,26 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-05T00:15:13.116Z",
-      "attemptedAt": "2026-12-05T00:15:12.074Z",
+      "checkedAt": "2026-12-05T02:01:51.858Z",
+      "attemptedAt": "2026-12-05T02:01:50.883Z",
       "data": {
         "items": [
+          {
+            "title": "毛孩商機從保健品延伸至新藥　業者：市場規模比想像大",
+            "url": "https://www.cna.com.tw/news/ahel/202612050026.aspx",
+            "publishedAt": "2026-12-05T01:06:46.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "12/7前高溫上看32度以上　吳德榮：下週北台灣轉濕涼",
+            "url": "https://www.cna.com.tw/news/ahel/202612050018.aspx",
+            "publishedAt": "2026-12-05T00:14:28.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "幾米沉浸式展覽曼谷登場　台泰插畫家跨文化交流",
             "url": "https://www.cna.com.tw/news/ahel/202612040313.aspx",
@@ -1132,22 +1139,6 @@
             "counties": [
               "連江縣"
             ]
-          },
-          {
-            "title": "日本高專年逾千人來台交流　半導體、AI成合作重點",
-            "url": "https://www.cna.com.tw/news/ahel/202612040189.aspx",
-            "publishedAt": "2026-12-04T08:32:41.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "育兒新制子法預告　勞動部：產假滿8週後可提前銷假",
-            "url": "https://www.cna.com.tw/news/ahel/202612040183.aspx",
-            "publishedAt": "2026-12-04T08:26:28.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1155,6 +1146,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-05T00:15:12.041Z"
+    "attemptedAt": "2026-12-05T02:01:50.847Z"
   }
 }
