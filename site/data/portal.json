@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T08:45:09.501Z",
+  "generatedAt": "2026-12-06T12:41:10.946Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:45:09.408Z",
-      "attemptedAt": "2026-12-06T08:45:08.487Z",
+      "checkedAt": "2026-12-06T12:41:10.626Z",
+      "attemptedAt": "2026-12-06T12:41:09.508Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:45:09.501Z",
-      "attemptedAt": "2026-12-06T08:45:08.531Z",
+      "checkedAt": "2026-12-06T12:41:10.946Z",
+      "attemptedAt": "2026-12-06T12:41:09.534Z",
       "data": {
         "items": []
       }
@@ -797,10 +797,58 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:45:09.012Z",
-      "attemptedAt": "2026-12-06T08:45:08.532Z",
+      "checkedAt": "2026-12-06T12:41:10.135Z",
+      "attemptedAt": "2026-12-06T12:41:09.535Z",
       "data": {
         "items": [
+          {
+            "title": "屏東王船文化館「千秋同慶」　百年神轎重返東港展出",
+            "url": "https://www.cna.com.tw/news/aloc/202612060170.aspx",
+            "publishedAt": "2026-12-06T11:40:39.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "花蓮區漁會推曼波魚冰棒　結合地方特色與創新",
+            "url": "https://www.cna.com.tw/news/aloc/202612060157.aspx",
+            "publishedAt": "2026-12-06T10:28:11.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "花蓮縣"
+            ]
+          },
+          {
+            "title": "台南農產登東京鐵塔耶誕市集　黃偉哲赴日推廣",
+            "url": "https://www.cna.com.tw/news/aloc/202612060152.aspx",
+            "publishedAt": "2026-12-06T10:13:00.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺南市"
+            ]
+          },
+          {
+            "title": "嘉基攜手企業捐44萬元　為125名弱勢家庭孩子圓夢",
+            "url": "https://www.cna.com.tw/news/aloc/202612060144.aspx",
+            "publishedAt": "2026-12-06T09:29:42.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "議員批為風水拆成功市場電梯　北市府將暫緩、研議",
+            "url": "https://www.cna.com.tw/news/aloc/202612060128.aspx",
+            "publishedAt": "2026-12-06T09:04:06.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺北市"
+            ]
+          },
           {
             "title": "就職典禮規劃中  何欣純：幫助台中市政的人都會邀請",
             "url": "https://www.cna.com.tw/news/aloc/202612060117.aspx",
@@ -912,44 +960,6 @@
             "counties": [
               "臺南市"
             ]
-          },
-          {
-            "title": "林廷翰婉拒任兒少處長　謝國樑尊重：續推大膽啟用年輕人",
-            "url": "https://www.cna.com.tw/news/aloc/202612060052.aspx",
-            "publishedAt": "2026-12-06T03:57:18.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "AAA加駁二動漫祭吸人潮　12/5高雄捷運運量創歷史次高",
-            "url": "https://www.cna.com.tw/news/aloc/202612060034.aspx",
-            "publishedAt": "2026-12-06T03:26:40.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "花蓮吉安4寶  冷鏈保鮮加持韭菜成高經濟特色產業",
-            "url": "https://www.cna.com.tw/news/aloc/202612060029.aspx",
-            "publishedAt": "2026-12-06T02:35:28.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "花蓮縣"
-            ]
-          },
-          {
-            "title": "婉拒接基隆兒少處長　林廷翰：為基隆付出初衷不變",
-            "url": "https://www.cna.com.tw/news/aloc/202612060027.aspx",
-            "publishedAt": "2026-12-06T02:30:24.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "基隆市"
-            ]
           }
         ]
       }
@@ -958,10 +968,36 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-06T08:45:09.003Z",
-      "attemptedAt": "2026-12-06T08:45:08.534Z",
+      "checkedAt": "2026-12-06T12:41:10.136Z",
+      "attemptedAt": "2026-12-06T12:41:09.535Z",
       "data": {
         "items": [
+          {
+            "title": "家總辦互喘餃子節　16縣市據點像到朋友家作客",
+            "url": "https://www.cna.com.tw/news/ahel/202612060159.aspx",
+            "publishedAt": "2026-12-06T10:33:15.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台北站12/7仍可能出現30度以上高溫　8日起北、東部轉雨",
+            "url": "https://www.cna.com.tw/news/ahel/202612060151.aspx",
+            "publishedAt": "2026-12-06T10:06:57.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺北市"
+            ]
+          },
+          {
+            "title": "陳志鴻：健康台灣深耕計畫3價值5亮點　締造新里程碑",
+            "url": "https://www.cna.com.tw/news/ahel/202612060147.aspx",
+            "publishedAt": "2026-12-06T09:48:49.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "24小時東吳超馬　印度好手破亞洲紀錄暨男子賽道紀錄",
             "url": "https://www.cna.com.tw/news/ahel/202612060124.aspx",
@@ -1093,42 +1129,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "旅遊補助經費使用率達73％　花蓮宜蘭台東最熱門",
-            "url": "https://www.cna.com.tw/news/ahel/202612060024.aspx",
-            "publishedAt": "2026-12-06T02:15:17.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "宜蘭縣",
-              "花蓮縣",
-              "臺東縣"
-            ]
-          },
-          {
-            "title": "玉山塔塔加台灣獼猴成群　偷襲搶遊客食物、垃圾",
-            "url": "https://www.cna.com.tw/news/ahel/202612060014.aspx",
-            "publishedAt": "2026-12-06T01:12:55.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "吳德榮：7日前暖如春高溫逾32度　9日北部、東部有雨降溫",
-            "url": "https://www.cna.com.tw/news/ahel/202612060012.aspx",
-            "publishedAt": "2026-12-06T00:35:50.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台鐵新市至永康電車線脫落　凌晨4時30分首班車前恢復雙線行車",
-            "url": "https://www.cna.com.tw/news/ahel/202612060002.aspx",
-            "publishedAt": "2026-12-05T16:36:18.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1136,6 +1136,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-06T08:45:08.486Z"
+    "attemptedAt": "2026-12-06T12:41:09.508Z"
   }
 }
