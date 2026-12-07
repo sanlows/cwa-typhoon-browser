@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T00:06:00.883Z",
+  "generatedAt": "2026-12-07T02:27:33.854Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:06:00.883Z",
-      "attemptedAt": "2026-12-07T00:05:59.758Z",
+      "checkedAt": "2026-12-07T02:27:33.854Z",
+      "attemptedAt": "2026-12-07T02:27:32.938Z",
       "data": {
         "counties": [
           {
@@ -787,27 +787,18 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:06:00.512Z",
-      "attemptedAt": "2026-12-07T00:05:59.801Z",
+      "checkedAt": "2026-12-07T02:27:33.708Z",
+      "attemptedAt": "2026-12-07T02:27:32.984Z",
       "data": {
-        "items": [
-          {
-            "title": "12/07 03:05 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612070305",
-            "publishedAt": "2026-12-06T19:05:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          }
-        ]
+        "items": []
       }
     },
     "local": {
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:06:00.351Z",
-      "attemptedAt": "2026-12-07T00:05:59.802Z",
+      "checkedAt": "2026-12-07T02:27:33.468Z",
+      "attemptedAt": "2026-12-07T02:27:32.985Z",
       "data": {
         "items": [
           {
@@ -977,10 +968,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-07T00:06:00.354Z",
-      "attemptedAt": "2026-12-07T00:05:59.804Z",
+      "checkedAt": "2026-12-07T02:27:33.464Z",
+      "attemptedAt": "2026-12-07T02:27:32.986Z",
       "data": {
         "items": [
+          {
+            "title": "吳德榮：8日北台灣氣溫微降　9日鋒面及東北風挾弱冷空氣南下",
+            "url": "https://www.cna.com.tw/news/ahel/202612070016.aspx",
+            "publishedAt": "2026-12-07T00:27:28.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "家總辦互喘餃子節　16縣市據點像到朋友家作客",
             "url": "https://www.cna.com.tw/news/ahel/202612060159.aspx",
@@ -1120,16 +1119,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "高雄金牌農村競賽得獎揭曉　圓富、日光小林勇奪雙金",
-            "url": "https://www.cna.com.tw/news/ahel/202612060072.aspx",
-            "publishedAt": "2026-12-06T05:17:04.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "高雄市"
-            ]
           }
         ]
       }
@@ -1137,6 +1126,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-07T00:05:59.758Z"
+    "attemptedAt": "2026-12-07T02:27:32.938Z"
   }
 }
