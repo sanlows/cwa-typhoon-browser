@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T21:45:14.907Z",
+  "generatedAt": "2026-12-08T01:51:04.343Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-07T21:45:14.473Z",
-      "attemptedAt": "2026-12-07T21:45:13.673Z",
+      "checkedAt": "2026-12-08T01:51:03.221Z",
+      "attemptedAt": "2026-12-08T01:51:02.193Z",
       "data": {
         "counties": [
           {
@@ -787,22 +787,14 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-07T21:45:14.907Z",
-      "attemptedAt": "2026-12-07T21:45:13.707Z",
+      "checkedAt": "2026-12-08T01:51:04.343Z",
+      "attemptedAt": "2026-12-08T01:51:02.227Z",
       "data": {
         "items": [
           {
             "title": "12/08 03:50 發布解除大雨特報",
             "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612080350",
             "publishedAt": "2026-12-07T19:50:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          },
-          {
-            "title": "12/08 02:05 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612080205",
-            "publishedAt": "2026-12-07T18:05:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-07T21:45:14.394Z",
-      "attemptedAt": "2026-12-07T21:45:13.708Z",
+      "checkedAt": "2026-12-08T01:51:02.906Z",
+      "attemptedAt": "2026-12-08T01:51:02.228Z",
       "data": {
         "items": [
           {
@@ -993,10 +985,26 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-07T21:45:14.219Z",
-      "attemptedAt": "2026-12-07T21:45:13.709Z",
+      "checkedAt": "2026-12-08T01:51:02.764Z",
+      "attemptedAt": "2026-12-08T01:51:02.229Z",
       "data": {
         "items": [
+          {
+            "title": "吳德榮：9日起兩波季風接力　北、東部轉濕涼",
+            "url": "https://www.cna.com.tw/news/ahel/202612080018.aspx",
+            "publishedAt": "2026-12-08T00:26:44.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台灣紀錄片影展匈牙利登場  聚焦多元議題獲熱烈迴響",
+            "url": "https://www.cna.com.tw/news/ahel/202612080012.aspx",
+            "publishedAt": "2026-12-07T23:43:30.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "今彩539第115295期　頭獎1注中獎",
             "url": "https://www.cna.com.tw/news/ahel/202612070290.aspx",
@@ -1104,24 +1112,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "台中獨立書店轉型人才培訓中心　空間延續十年共善",
-            "url": "https://www.cna.com.tw/news/ahel/202612070156.aspx",
-            "publishedAt": "2026-12-07T07:36:31.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "臺中市"
-            ]
-          },
-          {
-            "title": "桃捷行動支付8日升級　明年3月全線閘門可刷手機",
-            "url": "https://www.cna.com.tw/news/ahel/202612070155.aspx",
-            "publishedAt": "2026-12-07T07:35:29.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1129,6 +1119,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-07T21:45:13.672Z"
+    "attemptedAt": "2026-12-08T01:51:02.192Z"
   }
 }
