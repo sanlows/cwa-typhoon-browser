@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T09:24:59.300Z",
+  "generatedAt": "2026-12-12T11:15:06.440Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-12T09:24:59.300Z",
-      "attemptedAt": "2026-12-12T09:24:58.775Z",
+      "checkedAt": "2026-12-12T11:15:03.910Z",
+      "attemptedAt": "2026-12-12T11:15:02.873Z",
       "data": {
         "counties": [
           {
@@ -787,22 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-12T09:24:59.085Z",
-      "attemptedAt": "2026-12-12T09:24:58.807Z",
+      "checkedAt": "2026-12-12T11:15:04.785Z",
+      "attemptedAt": "2026-12-12T11:15:02.913Z",
       "data": {
         "items": [
           {
-            "title": "12/12 16:28 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612121628",
-            "publishedAt": "2026-12-12T08:28:00.000Z",
+            "title": "12/12 18:50 發布解除豪雨特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612121850",
+            "publishedAt": "2026-12-12T10:50:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
           },
           {
-            "title": "12/12 12:55 發布豪雨特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612121255",
-            "publishedAt": "2026-12-12T04:55:00.000Z",
+            "title": "12/12 16:28 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612121628",
+            "publishedAt": "2026-12-12T08:28:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,10 +814,38 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-12T09:24:59.189Z",
-      "attemptedAt": "2026-12-12T09:24:58.808Z",
+      "checkedAt": "2026-12-12T11:15:06.440Z",
+      "attemptedAt": "2026-12-12T11:15:02.915Z",
       "data": {
         "items": [
+          {
+            "title": "劉建國著手布局雲林縣政　小內閣名單陸續公布",
+            "url": "https://www.cna.com.tw/news/aloc/202612120132.aspx",
+            "publishedAt": "2026-12-12T09:51:44.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "雲林縣"
+            ]
+          },
+          {
+            "title": "弘道攜手企業與興大附農　邀百名弱勢長輩提前圍爐",
+            "url": "https://www.cna.com.tw/news/aloc/202612120129.aspx",
+            "publishedAt": "2026-12-12T09:34:38.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "台中食蛇龜生態給付有成　友善農地與巡護面積倍增",
+            "url": "https://www.cna.com.tw/news/aloc/202612120125.aspx",
+            "publishedAt": "2026-12-12T09:12:29.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺中市"
+            ]
+          },
           {
             "title": "雲林縣長選舉驗票完成　張嘉郡不提選舉無效訴訟",
             "url": "https://www.cna.com.tw/news/aloc/202612120118.aspx",
@@ -961,44 +989,6 @@
             "counties": [
               "高雄市"
             ]
-          },
-          {
-            "title": "屏東設計實力獲肯定　建築藝文音樂奪3獎",
-            "url": "https://www.cna.com.tw/news/aloc/202612120054.aspx",
-            "publishedAt": "2026-12-12T03:15:48.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "屏東縣"
-            ]
-          },
-          {
-            "title": "議員質疑生生喝鮮奶兌換率低須寫報告　北市教育局：未要求",
-            "url": "https://www.cna.com.tw/news/aloc/202612120038.aspx",
-            "publishedAt": "2026-12-12T03:01:14.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
-          },
-          {
-            "title": "雙子座流星雨來了　天文館：12/14晚間每小時上看150顆",
-            "url": "https://www.cna.com.tw/news/ahel/202612120034.aspx",
-            "publishedAt": "2026-12-12T02:47:06.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "何欣純12/14揭首波小內閣　優先拔擢台中在地人才",
-            "url": "https://www.cna.com.tw/news/aloc/202612120031.aspx",
-            "publishedAt": "2026-12-12T02:20:59.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺中市"
-            ]
           }
         ]
       }
@@ -1007,10 +997,42 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-12T09:24:58.968Z",
-      "attemptedAt": "2026-12-12T09:24:58.808Z",
+      "checkedAt": "2026-12-12T11:15:06.293Z",
+      "attemptedAt": "2026-12-12T11:15:02.916Z",
       "data": {
         "items": [
+          {
+            "title": "13日高溫上看30度　北台灣14日轉濕涼低溫探16度",
+            "url": "https://www.cna.com.tw/news/ahel/202612120128.aspx",
+            "publishedAt": "2026-12-12T09:25:35.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "中油：14日起汽柴油價格不調整　累計吸收約378.3億元",
+            "url": "https://www.cna.com.tw/news/ahel/202612120127.aspx",
+            "publishedAt": "2026-12-12T09:21:33.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台灣年吞11億顆安眠藥　醫籲睡不好逾3個月尋求專業診治",
+            "url": "https://www.cna.com.tw/news/ahel/202612120122.aspx",
+            "publishedAt": "2026-12-12T08:59:20.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "林保署「國產材台灣館」　連10屆奪建材展企業形象獎",
+            "url": "https://www.cna.com.tw/news/ahel/202612120121.aspx",
+            "publishedAt": "2026-12-12T08:51:18.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "傳2027年取消機上免稅品販售　華航：近期將公告",
             "url": "https://www.cna.com.tw/news/ahel/202612120102.aspx",
@@ -1116,30 +1138,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "大樂透第115113期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612110271.aspx",
-            "publishedAt": "2026-12-11T12:50:45.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "今彩539第115299期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612110269.aspx",
-            "publishedAt": "2026-12-11T12:42:40.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "反對藥品差額負擔「一刀切」  製藥公會：不利公平競爭",
-            "url": "https://www.cna.com.tw/news/ahel/202612110253.aspx",
-            "publishedAt": "2026-12-11T11:50:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1147,6 +1145,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-12T09:24:58.775Z"
+    "attemptedAt": "2026-12-12T11:15:02.872Z"
   }
 }
