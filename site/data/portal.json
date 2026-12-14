@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T05:35:30.188Z",
+  "generatedAt": "2026-12-14T07:09:53.963Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-14T05:35:30.188Z",
-      "attemptedAt": "2026-12-14T05:35:28.425Z",
+      "checkedAt": "2026-12-14T07:09:53.824Z",
+      "attemptedAt": "2026-12-14T07:09:52.036Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-14T05:35:29.914Z",
-      "attemptedAt": "2026-12-14T05:35:28.465Z",
+      "checkedAt": "2026-12-14T07:09:53.963Z",
+      "attemptedAt": "2026-12-14T07:09:52.074Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,54 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-14T05:35:29.486Z",
-      "attemptedAt": "2026-12-14T05:35:28.466Z",
+      "checkedAt": "2026-12-14T07:09:53.385Z",
+      "attemptedAt": "2026-12-14T07:09:52.075Z",
       "data": {
         "items": [
+          {
+            "title": "竹縣經國大橋交通改善工程動土　預計118年8月完工",
+            "url": "https://www.cna.com.tw/news/aloc/202612140129.aspx",
+            "publishedAt": "2026-12-14T06:25:23.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新竹縣"
+            ]
+          },
+          {
+            "title": "雙城論壇上海市台辦正副主任未准入境　林奕華：交流減少誤解",
+            "url": "https://www.cna.com.tw/news/aloc/202612140123.aspx",
+            "publishedAt": "2026-12-14T06:06:10.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "任滿前視察里長仍捧場　侯友宜：以為你們都不來了",
+            "url": "https://www.cna.com.tw/news/aloc/202612140114.aspx",
+            "publishedAt": "2026-12-14T05:41:51.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "大鵬灣跨海大橋12/19重新點燈　無人機煙火秀助陣",
+            "url": "https://www.cna.com.tw/news/aloc/202612140109.aspx",
+            "publishedAt": "2026-12-14T05:34:40.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "高雄「幼愛閱共讀站」啟用　可帶書本到戶外閱讀",
+            "url": "https://www.cna.com.tw/news/aloc/202612140106.aspx",
+            "publishedAt": "2026-12-14T05:30:33.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "高雄市"
+            ]
+          },
           {
             "title": "北市消、日大島救助犬校再簽備忘錄  深化搜救犬合作",
             "url": "https://www.cna.com.tw/news/aloc/202612140104.aspx",
@@ -923,46 +967,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "台南強化畜牧糞尿處理　廢棄物轉化能源及肥料",
-            "url": "https://www.cna.com.tw/news/aloc/202612130144.aspx",
-            "publishedAt": "2026-12-13T10:25:31.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺南市"
-            ]
-          },
-          {
-            "title": "高雄醫美診所休診引消費者恐慌　衛生局介入查察",
-            "url": "https://www.cna.com.tw/news/aloc/202612130119.aspx",
-            "publishedAt": "2026-12-13T09:09:35.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "竹縣文化局圖書館整修　自修室延長開放至明年1月底",
-            "url": "https://www.cna.com.tw/news/aloc/202612130114.aspx",
-            "publishedAt": "2026-12-13T08:48:24.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新竹縣"
-            ]
-          },
-          {
-            "title": "台北移民節  移民署「十八骰仔」懷舊童玩寓教於樂",
-            "url": "https://www.cna.com.tw/news/aloc/202612130110.aspx",
-            "publishedAt": "2026-12-13T08:37:16.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
           }
         ]
       }
@@ -971,10 +975,39 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-14T05:35:29.482Z",
-      "attemptedAt": "2026-12-14T05:35:28.467Z",
+      "checkedAt": "2026-12-14T07:09:53.387Z",
+      "attemptedAt": "2026-12-14T07:09:52.076Z",
       "data": {
         "items": [
+          {
+            "title": "曾為棒球名校　教育部：嘉義仁義高中116學年度停招",
+            "url": "https://www.cna.com.tw/news/ahel/202612140084.aspx",
+            "publishedAt": "2026-12-14T04:35:44.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "嘉義市",
+              "嘉義縣"
+            ]
+          },
+          {
+            "title": "台中8寶媽再添1寶  澄清醫院從第2胎照護到9胎",
+            "url": "https://www.cna.com.tw/news/ahel/202612140082.aspx",
+            "publishedAt": "2026-12-14T04:22:40.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺中市"
+            ]
+          },
+          {
+            "title": "LINE TODAY年度熱門新聞榜　美伊開戰能源危機居首",
+            "url": "https://www.cna.com.tw/news/ahel/202612140078.aspx",
+            "publishedAt": "2026-12-14T04:12:31.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "男無症狀患攝護腺癌第四期　醫籲有家族病史者定期篩檢",
             "url": "https://www.cna.com.tw/news/ahel/202612140077.aspx",
@@ -1087,22 +1120,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "吳德榮：未來一週3波東北季風　20日冷空氣偏強",
-            "url": "https://www.cna.com.tw/news/ahel/202612130015.aspx",
-            "publishedAt": "2026-12-13T00:26:45.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "今彩539第115300期　頭獎槓龜",
-            "url": "https://www.cna.com.tw/news/ahel/202612120179.aspx",
-            "publishedAt": "2026-12-12T14:02:31.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1110,6 +1127,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-14T05:35:28.425Z"
+    "attemptedAt": "2026-12-14T07:09:52.035Z"
   }
 }
