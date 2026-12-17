@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T14:29:55.180Z",
+  "generatedAt": "2026-12-17T19:15:47.806Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-17T14:29:54.237Z",
-      "attemptedAt": "2026-12-17T14:29:53.090Z",
+      "checkedAt": "2026-12-17T19:15:47.806Z",
+      "attemptedAt": "2026-12-17T19:15:46.198Z",
       "data": {
         "counties": [
           {
@@ -787,22 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-17T14:29:55.180Z",
-      "attemptedAt": "2026-12-17T14:29:53.126Z",
+      "checkedAt": "2026-12-17T19:15:47.632Z",
+      "attemptedAt": "2026-12-17T19:15:46.236Z",
       "data": {
         "items": [
           {
-            "title": "12/17 17:30 發布大雨特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612171730",
-            "publishedAt": "2026-12-17T09:30:00.000Z",
+            "title": "12/17 22:57 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612172257",
+            "publishedAt": "2026-12-17T14:57:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
           },
           {
-            "title": "12/17 16:26 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612171626",
-            "publishedAt": "2026-12-17T08:26:00.000Z",
+            "title": "12/17 17:30 發布大雨特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612171730",
+            "publishedAt": "2026-12-17T09:30:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-17T14:29:53.973Z",
-      "attemptedAt": "2026-12-17T14:29:53.128Z",
+      "checkedAt": "2026-12-17T19:15:47.537Z",
+      "attemptedAt": "2026-12-17T19:15:46.238Z",
       "data": {
         "items": [
           {
@@ -1013,10 +1013,26 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-17T14:29:53.975Z",
-      "attemptedAt": "2026-12-17T14:29:53.129Z",
+      "checkedAt": "2026-12-17T19:15:47.668Z",
+      "attemptedAt": "2026-12-17T19:15:46.240Z",
       "data": {
         "items": [
+          {
+            "title": "今彩539第115304期　頭獎槓龜",
+            "url": "https://www.cna.com.tw/news/ahel/202612170369.aspx",
+            "publishedAt": "2026-12-17T14:07:13.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "威力彩第115101期　頭獎槓龜",
+            "url": "https://www.cna.com.tw/news/ahel/202612170368.aspx",
+            "publishedAt": "2026-12-17T14:04:11.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "威力彩第115101期開獎",
             "url": "https://www.cna.com.tw/news/ahel/202612170353.aspx",
@@ -1128,24 +1144,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "廈門翔安機場將啟用　民航局：樂見中方務實處理飛安",
-            "url": "https://www.cna.com.tw/news/ahel/202612170229.aspx",
-            "publishedAt": "2026-12-17T08:55:07.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台灣美光獲國家職安衛獎遭質疑　勞動部：桃園廠勞資爭議已扣分",
-            "url": "https://www.cna.com.tw/news/ahel/202612170224.aspx",
-            "publishedAt": "2026-12-17T08:50:56.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "桃園市"
-            ]
           }
         ]
       }
@@ -1153,6 +1151,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-17T14:29:53.090Z"
+    "attemptedAt": "2026-12-17T19:15:46.198Z"
   }
 }
