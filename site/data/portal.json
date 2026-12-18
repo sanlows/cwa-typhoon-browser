@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T22:29:22.382Z",
+  "generatedAt": "2026-12-18T23:35:06.607Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-18T22:29:22.068Z",
-      "attemptedAt": "2026-12-18T22:29:21.143Z",
+      "checkedAt": "2026-12-18T23:35:06.174Z",
+      "attemptedAt": "2026-12-18T23:35:05.378Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-18T22:29:22.382Z",
-      "attemptedAt": "2026-12-18T22:29:21.176Z",
+      "checkedAt": "2026-12-18T23:35:06.607Z",
+      "attemptedAt": "2026-12-18T23:35:05.408Z",
       "data": {
         "items": [
           {
@@ -814,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-18T22:29:21.762Z",
-      "attemptedAt": "2026-12-18T22:29:21.178Z",
+      "checkedAt": "2026-12-18T23:35:05.851Z",
+      "attemptedAt": "2026-12-18T23:35:05.409Z",
       "data": {
         "items": [
           {
@@ -987,8 +987,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-18T22:29:21.726Z",
-      "attemptedAt": "2026-12-18T22:29:21.179Z",
+      "checkedAt": "2026-12-18T23:35:05.853Z",
+      "attemptedAt": "2026-12-18T23:35:05.410Z",
       "data": {
         "items": [
           {
@@ -1121,6 +1121,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-18T22:29:21.143Z"
+    "attemptedAt": "2026-12-18T23:35:05.377Z"
   }
 }
