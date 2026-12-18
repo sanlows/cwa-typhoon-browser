@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T01:51:40.723Z",
+  "generatedAt": "2026-12-18T02:07:15.509Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
-      "status": "error",
-      "checkedAt": "2026-12-17T22:54:15.486Z",
-      "attemptedAt": "2026-12-18T01:51:06.213Z",
+      "status": "ok",
+      "checkedAt": "2026-12-18T02:07:15.509Z",
+      "attemptedAt": "2026-12-18T02:07:14.190Z",
       "data": {
         "counties": [
           {
@@ -781,15 +781,14 @@
             ]
           }
         ]
-      },
-      "message": "本次來源讀取失敗；保留上次成功資料，請核對時間。"
+      }
     },
     "warnings": {
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-18T01:51:06.662Z",
-      "attemptedAt": "2026-12-18T01:51:06.238Z",
+      "checkedAt": "2026-12-18T02:07:14.946Z",
+      "attemptedAt": "2026-12-18T02:07:14.229Z",
       "data": {
         "items": [
           {
@@ -815,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-18T01:51:06.690Z",
-      "attemptedAt": "2026-12-18T01:51:06.239Z",
+      "checkedAt": "2026-12-18T02:07:14.743Z",
+      "attemptedAt": "2026-12-18T02:07:14.231Z",
       "data": {
         "items": [
           {
@@ -1014,8 +1013,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-18T01:51:06.453Z",
-      "attemptedAt": "2026-12-18T01:51:06.240Z",
+      "checkedAt": "2026-12-18T02:07:14.741Z",
+      "attemptedAt": "2026-12-18T02:07:14.232Z",
       "data": {
         "items": [
           {
@@ -1153,7 +1152,7 @@
     }
   },
   "cycloneAttempt": {
-    "status": "error",
-    "attemptedAt": "2026-12-18T01:51:06.213Z"
+    "status": "ok",
+    "attemptedAt": "2026-12-18T02:07:14.190Z"
   }
 }
