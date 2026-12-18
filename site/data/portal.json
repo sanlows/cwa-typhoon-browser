@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T22:54:16.526Z",
+  "generatedAt": "2026-12-18T01:51:40.723Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
-      "status": "ok",
+      "status": "error",
       "checkedAt": "2026-12-17T22:54:15.486Z",
-      "attemptedAt": "2026-12-17T22:54:14.313Z",
+      "attemptedAt": "2026-12-18T01:51:06.213Z",
       "data": {
         "counties": [
           {
@@ -781,24 +781,17 @@
             ]
           }
         ]
-      }
+      },
+      "message": "本次來源讀取失敗；保留上次成功資料，請核對時間。"
     },
     "warnings": {
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-17T22:54:16.526Z",
-      "attemptedAt": "2026-12-17T22:54:14.348Z",
+      "checkedAt": "2026-12-18T01:51:06.662Z",
+      "attemptedAt": "2026-12-18T01:51:06.238Z",
       "data": {
         "items": [
-          {
-            "title": "12/18 05:30 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612180530",
-            "publishedAt": "2026-12-17T21:30:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          },
           {
             "title": "12/18 05:25 發布大雨特報",
             "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612180525",
@@ -822,8 +815,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-17T22:54:15.197Z",
-      "attemptedAt": "2026-12-17T22:54:14.349Z",
+      "checkedAt": "2026-12-18T01:51:06.690Z",
+      "attemptedAt": "2026-12-18T01:51:06.239Z",
       "data": {
         "items": [
           {
@@ -1021,10 +1014,20 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-17T22:54:15.053Z",
-      "attemptedAt": "2026-12-17T22:54:14.350Z",
+      "checkedAt": "2026-12-18T01:51:06.453Z",
+      "attemptedAt": "2026-12-18T01:51:06.240Z",
       "data": {
         "items": [
+          {
+            "title": "吳德榮：白天偏熱　20日起苗栗以北低溫探8度以下",
+            "url": "https://www.cna.com.tw/news/ahel/202612180018.aspx",
+            "publishedAt": "2026-12-18T00:23:32.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "苗栗縣"
+            ]
+          },
           {
             "title": "今彩539第115304期　頭獎槓龜",
             "url": "https://www.cna.com.tw/news/ahel/202612170369.aspx",
@@ -1144,21 +1147,13 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "免除外籍看護雇主30天空窗期　洪申翰：1月中提修法",
-            "url": "https://www.cna.com.tw/news/ahel/202612170235.aspx",
-            "publishedAt": "2026-12-17T09:03:20.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
     }
   },
   "cycloneAttempt": {
-    "status": "ok",
-    "attemptedAt": "2026-12-17T22:54:14.312Z"
+    "status": "error",
+    "attemptedAt": "2026-12-18T01:51:06.213Z"
   }
 }
