@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T14:58:15.371Z",
+  "generatedAt": "2026-12-18T18:47:44.285Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-18T14:58:15.371Z",
-      "attemptedAt": "2026-12-18T14:58:14.834Z",
+      "checkedAt": "2026-12-18T18:47:43.302Z",
+      "attemptedAt": "2026-12-18T18:47:42.087Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-18T14:58:15.291Z",
-      "attemptedAt": "2026-12-18T14:58:14.858Z",
+      "checkedAt": "2026-12-18T18:47:44.285Z",
+      "attemptedAt": "2026-12-18T18:47:42.114Z",
       "data": {
         "items": [
           {
@@ -806,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-18T14:58:15.231Z",
-      "attemptedAt": "2026-12-18T14:58:14.859Z",
+      "checkedAt": "2026-12-18T18:47:43.014Z",
+      "attemptedAt": "2026-12-18T18:47:42.115Z",
       "data": {
         "items": [
           {
@@ -979,10 +979,42 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-18T14:58:15.005Z",
-      "attemptedAt": "2026-12-18T14:58:14.860Z",
+      "checkedAt": "2026-12-18T18:47:42.871Z",
+      "attemptedAt": "2026-12-18T18:47:42.116Z",
       "data": {
         "items": [
+          {
+            "title": "事後避孕藥試辦雙軌制　線上取碼到指定藥局服用",
+            "url": "https://www.cna.com.tw/news/ahel/202612180344.aspx",
+            "publishedAt": "2026-12-18T14:56:23.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "今彩539第115305期　頭獎4注中獎",
+            "url": "https://www.cna.com.tw/news/ahel/202612180339.aspx",
+            "publishedAt": "2026-12-18T14:06:12.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "大樂透第115115期　頭獎槓龜",
+            "url": "https://www.cna.com.tw/news/ahel/202612180337.aspx",
+            "publishedAt": "2026-12-18T14:04:08.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "俄羅斯千島群島規模7.2地震　氣象署發布海嘯消息嚴密監視",
+            "url": "https://www.cna.com.tw/news/ahel/202612180333.aspx",
+            "publishedAt": "2026-12-18T13:38:59.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "大樂透第115115期開獎",
             "url": "https://www.cna.com.tw/news/ahel/202612180323.aspx",
@@ -1074,32 +1106,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "首例本土茲卡足跡遍及4處　疾管署發布醫界通函",
-            "url": "https://www.cna.com.tw/news/ahel/202612180209.aspx",
-            "publishedAt": "2026-12-18T08:23:26.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "石虎野放疑遭路殺　動保團體籲南投縣府重評估風險",
-            "url": "https://www.cna.com.tw/news/ahel/202612180203.aspx",
-            "publishedAt": "2026-12-18T08:15:13.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "南投縣"
-            ]
-          },
-          {
-            "title": "藥局116年試賣事後避孕藥　衛福部：還未改類、非全面開放",
-            "url": "https://www.cna.com.tw/news/ahel/202612180200.aspx",
-            "publishedAt": "2026-12-18T08:07:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1107,6 +1113,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-18T14:58:14.833Z"
+    "attemptedAt": "2026-12-18T18:47:42.087Z"
   }
 }
