@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T23:35:06.607Z",
+  "generatedAt": "2026-12-19T01:38:15.547Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-18T23:35:06.174Z",
-      "attemptedAt": "2026-12-18T23:35:05.378Z",
+      "checkedAt": "2026-12-19T01:38:15.501Z",
+      "attemptedAt": "2026-12-19T01:38:14.033Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-18T23:35:06.607Z",
-      "attemptedAt": "2026-12-18T23:35:05.408Z",
+      "checkedAt": "2026-12-19T01:38:15.547Z",
+      "attemptedAt": "2026-12-19T01:38:14.053Z",
       "data": {
         "items": [
           {
@@ -814,10 +814,18 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-18T23:35:05.851Z",
-      "attemptedAt": "2026-12-18T23:35:05.409Z",
+      "checkedAt": "2026-12-19T01:38:15.085Z",
+      "attemptedAt": "2026-12-19T01:38:14.054Z",
       "data": {
         "items": [
+          {
+            "title": "武陵櫻花季116/2/13起交管　假藉登山賞櫻禁入園3年",
+            "url": "https://www.cna.com.tw/news/ahel/202612190014.aspx",
+            "publishedAt": "2026-12-19T01:09:16.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
           {
             "title": "甫完成6連霸　苗縣議員楊恭林涉賄選遭羈押",
             "url": "https://www.cna.com.tw/news/aloc/202612180327.aspx",
@@ -969,16 +977,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "台中市警局傳疑霸凌事件　女警提申訴將啟動調查",
-            "url": "https://www.cna.com.tw/news/aloc/202612180187.aspx",
-            "publishedAt": "2026-12-18T07:32:38.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺中市"
-            ]
           }
         ]
       }
@@ -987,10 +985,34 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-18T23:35:05.853Z",
-      "attemptedAt": "2026-12-18T23:35:05.410Z",
+      "checkedAt": "2026-12-19T01:38:15.230Z",
+      "attemptedAt": "2026-12-19T01:38:14.054Z",
       "data": {
         "items": [
+          {
+            "title": "青聚點首度開放2年期　獎勵金上限提高到180萬元",
+            "url": "https://www.cna.com.tw/news/ahel/202612190016.aspx",
+            "publishedAt": "2026-12-19T01:19:20.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "武陵櫻花季116/2/13起交管　假藉登山賞櫻禁入園3年",
+            "url": "https://www.cna.com.tw/news/ahel/202612190014.aspx",
+            "publishedAt": "2026-12-19T01:09:16.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "冷氣團南下晚間起明顯降溫　吳德榮：20至22日清晨探8度",
+            "url": "https://www.cna.com.tw/news/ahel/202612190012.aspx",
+            "publishedAt": "2026-12-19T00:34:11.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "事後避孕藥試辦雙軌制　線上取碼到指定藥局服用",
             "url": "https://www.cna.com.tw/news/ahel/202612180344.aspx",
@@ -1090,30 +1112,6 @@
             "counties": [
               "臺北市"
             ]
-          },
-          {
-            "title": "防災士突破21萬人　劉世芳盼拓及高齡長輩與多語培訓",
-            "url": "https://www.cna.com.tw/news/ahel/202612180232.aspx",
-            "publishedAt": "2026-12-18T08:58:15.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "吳福訓推廣布袋戲半世紀　獲藝術教育貢獻獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612180228.aspx",
-            "publishedAt": "2026-12-18T08:47:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "移工失聯雇主不能解除勞動契約？勞動部闢謠",
-            "url": "https://www.cna.com.tw/news/ahel/202612180212.aspx",
-            "publishedAt": "2026-12-18T08:29:32.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1121,6 +1119,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-18T23:35:05.377Z"
+    "attemptedAt": "2026-12-19T01:38:14.033Z"
   }
 }
