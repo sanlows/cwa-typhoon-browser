@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T06:55:49.408Z",
+  "generatedAt": "2026-12-19T08:33:27.471Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-19T06:55:49.175Z",
-      "attemptedAt": "2026-12-19T06:55:48.543Z",
+      "checkedAt": "2026-12-19T08:33:27.471Z",
+      "attemptedAt": "2026-12-19T08:33:25.852Z",
       "data": {
         "counties": [
           {
@@ -787,14 +787,14 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-19T06:55:49.408Z",
-      "attemptedAt": "2026-12-19T06:55:48.582Z",
+      "checkedAt": "2026-12-19T08:33:27.111Z",
+      "attemptedAt": "2026-12-19T08:33:25.889Z",
       "data": {
         "items": [
           {
-            "title": "12/19 12:55 發布解除大雨特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612191255",
-            "publishedAt": "2026-12-19T04:55:00.000Z",
+            "title": "12/19 15:30 發布大雨特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W26.html?T=202612191530",
+            "publishedAt": "2026-12-19T07:30:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,10 +814,50 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-19T06:55:48.911Z",
-      "attemptedAt": "2026-12-19T06:55:48.583Z",
+      "checkedAt": "2026-12-19T08:33:26.639Z",
+      "attemptedAt": "2026-12-19T08:33:25.890Z",
       "data": {
         "items": [
+          {
+            "title": "屏東無人機航空嘉年華登場　龍鳳造型升空吸睛",
+            "url": "https://www.cna.com.tw/news/aloc/202612190115.aspx",
+            "publishedAt": "2026-12-19T07:27:57.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "李四川公布小內閣　民眾黨秘書長周榆修任新北副市長",
+            "url": "https://www.cna.com.tw/news/aloc/202612190111.aspx",
+            "publishedAt": "2026-12-19T07:18:49.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新北市"
+            ]
+          },
+          {
+            "title": "國際獅子會捐880萬元化學消防車　強化新北救災效率",
+            "url": "https://www.cna.com.tw/news/aloc/202612190110.aspx",
+            "publishedAt": "2026-12-19T07:13:47.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新北市"
+            ]
+          },
+          {
+            "title": "留任北市府社會局長？姚淑文：在任何地方都可回饋社會",
+            "url": "https://www.cna.com.tw/news/aloc/202612190105.aspx",
+            "publishedAt": "2026-12-19T06:51:36.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺北市"
+            ]
+          },
           {
             "title": "台東鳳梨釋迦產季開跑　國內外通路全面啟動",
             "url": "https://www.cna.com.tw/news/aloc/202612190099.aspx",
@@ -951,45 +991,6 @@
             "counties": [
               "苗栗縣"
             ]
-          },
-          {
-            "title": "澎湖消防局推防災強韌台灣計畫　獲全國特優",
-            "url": "https://www.cna.com.tw/news/aloc/202612180326.aspx",
-            "publishedAt": "2026-12-18T13:09:39.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "澎湖縣"
-            ]
-          },
-          {
-            "title": "彰縣活化彰化郡役所官舍　李仲生故事館開館亮相",
-            "url": "https://www.cna.com.tw/news/aloc/202612180268.aspx",
-            "publishedAt": "2026-12-18T09:47:33.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "彰化縣"
-            ]
-          },
-          {
-            "title": "馨生公益市集新竹登場　邀消費支持被害家庭",
-            "url": "https://www.cna.com.tw/news/aloc/202612180251.aspx",
-            "publishedAt": "2026-12-18T09:35:58.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新竹市",
-              "新竹縣"
-            ]
-          },
-          {
-            "title": "布袋戲文化園區揭幕　素還真、史艷文入口意象",
-            "url": "https://www.cna.com.tw/news/aloc/202612180249.aspx",
-            "publishedAt": "2026-12-18T09:24:53.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
           }
         ]
       }
@@ -998,10 +999,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-19T06:55:48.913Z",
-      "attemptedAt": "2026-12-19T06:55:48.584Z",
+      "checkedAt": "2026-12-19T08:33:26.637Z",
+      "attemptedAt": "2026-12-19T08:33:25.891Z",
       "data": {
         "items": [
+          {
+            "title": "與家長會長對談　鄭英耀：有問題就改、憂對教育冷漠",
+            "url": "https://www.cna.com.tw/news/ahel/202612190113.aspx",
+            "publishedAt": "2026-12-19T07:19:53.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "朝野爭普發現金　台大校長籲挹注長期人才培育",
             "url": "https://www.cna.com.tw/news/ahel/202612190092.aspx",
@@ -1163,14 +1172,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "青聚點首度開放2年期　獎勵金上限提高到180萬元",
-            "url": "https://www.cna.com.tw/news/ahel/202612190016.aspx",
-            "publishedAt": "2026-12-19T01:19:20.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1178,6 +1179,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-19T06:55:48.543Z"
+    "attemptedAt": "2026-12-19T08:33:25.852Z"
   }
 }
