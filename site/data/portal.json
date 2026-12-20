@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T06:07:45.407Z",
+  "generatedAt": "2026-12-20T07:56:34.427Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-20T06:07:45.136Z",
-      "attemptedAt": "2026-12-20T06:07:44.170Z",
+      "checkedAt": "2026-12-20T07:56:34.342Z",
+      "attemptedAt": "2026-12-20T07:56:32.904Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-20T06:07:45.407Z",
-      "attemptedAt": "2026-12-20T06:07:44.199Z",
+      "checkedAt": "2026-12-20T07:56:34.427Z",
+      "attemptedAt": "2026-12-20T07:56:32.935Z",
       "data": {
         "items": [
           {
@@ -830,10 +830,40 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-20T06:07:44.850Z",
-      "attemptedAt": "2026-12-20T06:07:44.200Z",
+      "checkedAt": "2026-12-20T07:56:34.066Z",
+      "attemptedAt": "2026-12-20T07:56:32.936Z",
       "data": {
         "items": [
+          {
+            "title": "桃園舊公寓微型修繕補助　延長至116年10月底",
+            "url": "https://www.cna.com.tw/news/aloc/202612200088.aspx",
+            "publishedAt": "2026-12-20T07:25:56.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "桃園市"
+            ]
+          },
+          {
+            "title": "台中旅宿業主攜手家扶 邀旅人募百份耶誕禮品助弱勢",
+            "url": "https://www.cna.com.tw/news/aloc/202612200086.aspx",
+            "publishedAt": "2026-12-20T07:16:51.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺中市"
+            ]
+          },
+          {
+            "title": "嘉市肉品市場斥資逾3.3億元升級　最快116年3月營運",
+            "url": "https://www.cna.com.tw/news/aloc/202612200082.aspx",
+            "publishedAt": "2026-12-20T06:53:43.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "嘉義市"
+            ]
+          },
           {
             "title": "花蓮縣政府攜手東華大學  擴大農產品碳足跡輔導",
             "url": "https://www.cna.com.tw/news/aloc/202612200071.aspx",
@@ -982,36 +1012,6 @@
               "嘉義市",
               "嘉義縣"
             ]
-          },
-          {
-            "title": "台南青農傳承柴燒黑糖　黃偉哲盼關山里被更多人看見",
-            "url": "https://www.cna.com.tw/news/aloc/202612190117.aspx",
-            "publishedAt": "2026-12-19T07:49:02.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺南市"
-            ]
-          },
-          {
-            "title": "屏東無人機航空嘉年華登場　龍鳳造型升空吸睛",
-            "url": "https://www.cna.com.tw/news/aloc/202612190115.aspx",
-            "publishedAt": "2026-12-19T07:27:57.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "屏東縣"
-            ]
-          },
-          {
-            "title": "李四川公布小內閣　民眾黨秘書長周榆修任新北副市長",
-            "url": "https://www.cna.com.tw/news/aloc/202612190111.aspx",
-            "publishedAt": "2026-12-19T07:18:49.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新北市"
-            ]
           }
         ]
       }
@@ -1020,10 +1020,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-20T06:07:44.854Z",
-      "attemptedAt": "2026-12-20T06:07:44.201Z",
+      "checkedAt": "2026-12-20T07:56:34.065Z",
+      "attemptedAt": "2026-12-20T07:56:32.937Z",
       "data": {
         "items": [
+          {
+            "title": "19歲籃球新星車禍逝　台師大男籃奪勝悼永遠的一份子",
+            "url": "https://www.cna.com.tw/news/ahel/202612200072.aspx",
+            "publishedAt": "2026-12-20T05:55:21.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "北港朝天宮報馬仔傳承　大學教師扛轎8年接棒",
             "url": "https://www.cna.com.tw/news/ahel/202612200066.aspx",
@@ -1180,6 +1188,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-20T06:07:44.170Z"
+    "attemptedAt": "2026-12-20T07:56:32.904Z"
   }
 }
