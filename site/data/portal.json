@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T03:51:11.869Z",
+  "generatedAt": "2026-12-22T06:33:34.386Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-22T03:51:10.788Z",
-      "attemptedAt": "2026-12-22T03:51:10.151Z",
+      "checkedAt": "2026-12-22T06:33:33.842Z",
+      "attemptedAt": "2026-12-22T06:33:32.918Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T03:51:11.869Z",
-      "attemptedAt": "2026-12-22T03:51:10.189Z",
+      "checkedAt": "2026-12-22T06:33:34.386Z",
+      "attemptedAt": "2026-12-22T06:33:32.957Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,110 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-22T03:51:10.349Z",
-      "attemptedAt": "2026-12-22T03:51:10.190Z",
+      "checkedAt": "2026-12-22T06:33:33.384Z",
+      "attemptedAt": "2026-12-22T06:33:32.958Z",
       "data": {
         "items": [
+          {
+            "title": "迎接2027　台南近百間寺廟教會跨年夜敲鐘祈福",
+            "url": "https://www.cna.com.tw/news/aloc/202612220119.aspx",
+            "publishedAt": "2026-12-22T05:54:55.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺南市"
+            ]
+          },
+          {
+            "title": "周春米捐選舉補助款行善公益　15個單位受惠",
+            "url": "https://www.cna.com.tw/news/aloc/202612220112.aspx",
+            "publishedAt": "2026-12-22T05:35:40.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "金門7支台灣民間自主緊急應變隊  建跨領域自主防災網絡",
+            "url": "https://www.cna.com.tw/news/aloc/202612220111.aspx",
+            "publishedAt": "2026-12-22T05:34:38.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "金門縣"
+            ]
+          },
+          {
+            "title": "侯友宜：殺死警察要從重量刑　反廢死立場不變",
+            "url": "https://www.cna.com.tw/news/aloc/202612220102.aspx",
+            "publishedAt": "2026-12-22T05:06:17.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "台南新市府人事　嚴婉玲出任青年局籌備處主任",
+            "url": "https://www.cna.com.tw/news/aloc/202612220098.aspx",
+            "publishedAt": "2026-12-22T04:49:08.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺南市"
+            ]
+          },
+          {
+            "title": "國民黨陳炳甫與葉林傳拜會無黨籍議員當選人　爭取支持正副議長",
+            "url": "https://www.cna.com.tw/news/aloc/202612220097.aspx",
+            "publishedAt": "2026-12-22T04:46:06.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "林國漳公布小內閣　陳鑫益、韓瑩任宜蘭副縣長",
+            "url": "https://www.cna.com.tw/news/aloc/202612220094.aspx",
+            "publishedAt": "2026-12-22T04:36:59.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "宜蘭縣"
+            ]
+          },
+          {
+            "title": "陳素月公布彰化小內閣　謝昌達、賴博司任副縣長",
+            "url": "https://www.cna.com.tw/news/aloc/202612220089.aspx",
+            "publishedAt": "2026-12-22T04:11:49.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "彰化縣"
+            ]
+          },
+          {
+            "title": "盧秀燕主持任內最後市政會議  專案報告8年施政成果",
+            "url": "https://www.cna.com.tw/news/aloc/202612220087.aspx",
+            "publishedAt": "2026-12-22T04:10:44.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "九九峰秋海棠復育有成　南投草屯平林社區迎來盛開",
+            "url": "https://www.cna.com.tw/news/ahel/202612220081.aspx",
+            "publishedAt": "2026-12-22T03:58:32.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "南投縣"
+            ]
+          },
+          {
+            "title": "延攬「Z9」吳達偉掌資訊局遭批找網軍　蔣萬安力挺其專業",
+            "url": "https://www.cna.com.tw/news/aloc/202612220076.aspx",
+            "publishedAt": "2026-12-22T03:49:21.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
           {
             "title": "任內最後市政會議　陳其邁笑說：夢到跟市政有關的夢",
             "url": "https://www.cna.com.tw/news/aloc/202612220052.aspx",
@@ -881,85 +981,6 @@
             "counties": [
               "新竹市"
             ]
-          },
-          {
-            "title": "谷立言拜會黃偉哲　盼台南與美國交流持續發展",
-            "url": "https://www.cna.com.tw/news/aloc/202612210234.aspx",
-            "publishedAt": "2026-12-21T09:58:31.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺南市"
-            ]
-          },
-          {
-            "title": "北市聯醫導入智慧醫療　心肌梗塞搶救多爭取14分鐘",
-            "url": "https://www.cna.com.tw/news/ahel/202612210224.aspx",
-            "publishedAt": "2026-12-21T09:31:09.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
-          },
-          {
-            "title": "東海大學推世界學堂計畫　助弱勢兒童跨越資源落差",
-            "url": "https://www.cna.com.tw/news/aloc/202612210208.aspx",
-            "publishedAt": "2026-12-21T09:18:36.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "南投啟用大型復康巴士新車　無障礙交通再升級",
-            "url": "https://www.cna.com.tw/news/aloc/202612210201.aspx",
-            "publishedAt": "2026-12-21T09:08:21.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "南投縣"
-            ]
-          },
-          {
-            "title": "從黑熊滋擾到人熊共存　林保署攜手花蓮蜂農守護山林",
-            "url": "https://www.cna.com.tw/news/aloc/202612210197.aspx",
-            "publishedAt": "2026-12-21T08:58:11.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "花蓮縣"
-            ]
-          },
-          {
-            "title": "「孩想陪你長大聯盟」總召徐妮妮  接任基隆兒少處長",
-            "url": "https://www.cna.com.tw/news/aloc/202612210188.aspx",
-            "publishedAt": "2026-12-21T08:22:51.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "基隆市"
-            ]
-          },
-          {
-            "title": "新竹喜來登攜手家扶推公益計畫　結合餐會與藝術共創",
-            "url": "https://www.cna.com.tw/news/aloc/202612210174.aspx",
-            "publishedAt": "2026-12-21T07:56:21.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新竹市",
-              "新竹縣"
-            ]
-          },
-          {
-            "title": "高雄義大元旦999秒跨年煙火  將實施交管、免費接駁",
-            "url": "https://www.cna.com.tw/news/aloc/202612210169.aspx",
-            "publishedAt": "2026-12-21T07:42:11.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
           }
         ]
       }
@@ -968,10 +989,68 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-22T03:51:10.350Z",
-      "attemptedAt": "2026-12-22T03:51:10.192Z",
+      "checkedAt": "2026-12-22T06:33:33.507Z",
+      "attemptedAt": "2026-12-22T06:33:32.959Z",
       "data": {
         "items": [
+          {
+            "title": "2批日本草莓農藥超標　176公斤退運銷毀未流入市場",
+            "url": "https://www.cna.com.tw/news/ahel/202612220090.aspx",
+            "publishedAt": "2026-12-22T04:20:51.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "九九峰秋海棠復育有成　南投草屯平林社區迎來盛開",
+            "url": "https://www.cna.com.tw/news/ahel/202612220081.aspx",
+            "publishedAt": "2026-12-22T03:58:32.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "南投縣"
+            ]
+          },
+          {
+            "title": "傳剖腹產自費無上限  健保署：調整指標未開放任意收費",
+            "url": "https://www.cna.com.tw/news/ahel/202612220075.aspx",
+            "publishedAt": "2026-12-22T03:47:19.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "中華電AI構築保育　守住黑面琵鷺濕地和石虎回家路",
+            "url": "https://www.cna.com.tw/news/ahel/202612220072.aspx",
+            "publishedAt": "2026-12-22T03:38:12.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "廢核平台反對核二再運轉　籲台電撤回計畫",
+            "url": "https://www.cna.com.tw/news/ahel/202612220071.aspx",
+            "publishedAt": "2026-12-22T03:37:10.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "三貂角燈塔施工 23日起園區暫停開放",
+            "url": "https://www.cna.com.tw/news/ahel/202612220055.aspx",
+            "publishedAt": "2026-12-22T03:11:36.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "女子患子宮肌腺症經血多到穿紙尿褲  中醫調理改善",
+            "url": "https://www.cna.com.tw/news/ahel/202612220041.aspx",
+            "publishedAt": "2026-12-22T02:43:07.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "今晨新竹關西8.6度　吳德榮：24日前回溫耶誕節再轉冷",
             "url": "https://www.cna.com.tw/news/ahel/202612220015.aspx",
@@ -1075,56 +1154,6 @@
               "宜蘭縣",
               "花蓮縣"
             ]
-          },
-          {
-            "title": "北市聯醫導入智慧醫療　心肌梗塞搶救多爭取14分鐘",
-            "url": "https://www.cna.com.tw/news/ahel/202612210224.aspx",
-            "publishedAt": "2026-12-21T09:31:09.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "臺北市"
-            ]
-          },
-          {
-            "title": "林口長庚新生兒觀察病房整併　衛福部：不影響就醫",
-            "url": "https://www.cna.com.tw/news/ahel/202612210209.aspx",
-            "publishedAt": "2026-12-21T09:20:38.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台灣與新加坡因應少子化　學校空間轉型長照托育等多元用途",
-            "url": "https://www.cna.com.tw/news/ahel/202612210165.aspx",
-            "publishedAt": "2026-12-21T07:28:02.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "桃機行李綁帶等異物造成系統異常　115年已逾900件",
-            "url": "https://www.cna.com.tw/news/ahel/202612210161.aspx",
-            "publishedAt": "2026-12-21T07:21:54.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "文化大學校長王子奇涉違規兼課　校方：已提辭呈",
-            "url": "https://www.cna.com.tw/news/ahel/202612210158.aspx",
-            "publishedAt": "2026-12-21T07:16:47.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "合歡山凍成銀白雪國　台14甲線21日夜間預警封閉",
-            "url": "https://www.cna.com.tw/news/ahel/202612210150.aspx",
-            "publishedAt": "2026-12-21T07:11:30.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1132,6 +1161,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-22T03:51:10.150Z"
+    "attemptedAt": "2026-12-22T06:33:32.918Z"
   }
 }
