@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T14:33:10.453Z",
+  "generatedAt": "2026-12-22T17:44:22.291Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-22T14:33:10.190Z",
-      "attemptedAt": "2026-12-22T14:33:09.519Z",
+      "checkedAt": "2026-12-22T17:44:22.290Z",
+      "attemptedAt": "2026-12-22T17:44:20.981Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-22T14:33:10.453Z",
-      "attemptedAt": "2026-12-22T14:33:09.549Z",
+      "checkedAt": "2026-12-22T17:44:21.865Z",
+      "attemptedAt": "2026-12-22T17:44:21.006Z",
       "data": {
         "items": [
           {
@@ -806,10 +806,20 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-22T14:33:09.979Z",
-      "attemptedAt": "2026-12-22T14:33:09.550Z",
+      "checkedAt": "2026-12-22T17:44:21.531Z",
+      "attemptedAt": "2026-12-22T17:44:21.007Z",
       "data": {
         "items": [
+          {
+            "title": "陳見賢傳獲徵詢留任竹縣副縣長　鄭朝方：不分黨派",
+            "url": "https://www.cna.com.tw/news/aloc/202612220322.aspx",
+            "publishedAt": "2026-12-22T15:40:20.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新竹縣"
+            ]
+          },
           {
             "title": "彰化縣正副議長選舉藍營未定　許原龍表態爭取議長",
             "url": "https://www.cna.com.tw/news/aloc/202612220289.aspx",
@@ -983,17 +993,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "蔡易餘透露新人事　嘉義縣新聞行銷處長由蕭瑛碧接任",
-            "url": "https://www.cna.com.tw/news/aloc/202612220169.aspx",
-            "publishedAt": "2026-12-22T07:34:42.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "嘉義市",
-              "嘉義縣"
-            ]
           }
         ]
       }
@@ -1002,10 +1001,28 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-22T14:33:09.966Z",
-      "attemptedAt": "2026-12-22T14:33:09.551Z",
+      "checkedAt": "2026-12-22T17:44:21.537Z",
+      "attemptedAt": "2026-12-22T17:44:21.008Z",
       "data": {
         "items": [
+          {
+            "title": "今彩539第115308期　頭獎3注中獎",
+            "url": "https://www.cna.com.tw/news/ahel/202612220309.aspx",
+            "publishedAt": "2026-12-22T14:10:49.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "大樂透頭獎1億元1注獨得　獎落台北信義區",
+            "url": "https://www.cna.com.tw/news/ahel/202612220308.aspx",
+            "publishedAt": "2026-12-22T14:08:47.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺北市"
+            ]
+          },
           {
             "title": "談移工來源國政策　陳時中：東南亞首選不變",
             "url": "https://www.cna.com.tw/news/ahel/202612220297.aspx",
@@ -1109,30 +1126,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "阿里山林鐵全新森里號列車亮相　2027年元旦起營運",
-            "url": "https://www.cna.com.tw/news/ahel/202612220182.aspx",
-            "publishedAt": "2026-12-22T08:10:10.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "不讓韓國MERS院內群聚重演　疾管署通函強化感染管制",
-            "url": "https://www.cna.com.tw/news/ahel/202612220178.aspx",
-            "publishedAt": "2026-12-22T08:04:02.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "追撞國道緩撞車事故率前3高車型出爐　VOLVO XC90居首",
-            "url": "https://www.cna.com.tw/news/ahel/202612220176.aspx",
-            "publishedAt": "2026-12-22T08:03:58.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1140,6 +1133,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-22T14:33:09.519Z"
+    "attemptedAt": "2026-12-22T17:44:20.981Z"
   }
 }
