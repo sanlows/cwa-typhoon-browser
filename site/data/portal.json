@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T14:50:10.259Z",
+  "generatedAt": "2026-12-23T16:44:37.234Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-23T14:50:10.145Z",
-      "attemptedAt": "2026-12-23T14:50:09.540Z",
+      "checkedAt": "2026-12-23T16:44:36.979Z",
+      "attemptedAt": "2026-12-23T16:44:35.605Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-23T14:50:10.259Z",
-      "attemptedAt": "2026-12-23T14:50:09.579Z",
+      "checkedAt": "2026-12-23T16:44:37.234Z",
+      "attemptedAt": "2026-12-23T16:44:35.630Z",
       "data": {
         "items": [
           {
@@ -806,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-23T14:50:10.105Z",
-      "attemptedAt": "2026-12-23T14:50:09.580Z",
+      "checkedAt": "2026-12-23T16:44:36.641Z",
+      "attemptedAt": "2026-12-23T16:44:35.631Z",
       "data": {
         "items": [
           {
@@ -985,10 +985,26 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-23T14:50:10.107Z",
-      "attemptedAt": "2026-12-23T14:50:09.581Z",
+      "checkedAt": "2026-12-23T16:44:36.678Z",
+      "attemptedAt": "2026-12-23T16:44:35.632Z",
       "data": {
         "items": [
+          {
+            "title": "消保會議通過　修正泡水車分級定義、增電動車規範",
+            "url": "https://www.cna.com.tw/news/ahel/202612230360.aspx",
+            "publishedAt": "2026-12-23T14:32:31.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "今彩539第115309期　頭獎2注中獎",
+            "url": "https://www.cna.com.tw/news/ahel/202612230352.aspx",
+            "publishedAt": "2026-12-23T14:04:14.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "今彩539第115309期開獎",
             "url": "https://www.cna.com.tw/news/ahel/202612230338.aspx",
@@ -1120,24 +1136,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "高雄跨國鐵道觀光宣傳　促日韓旅客人次成長逾3成",
-            "url": "https://www.cna.com.tw/news/ahel/202612230202.aspx",
-            "publishedAt": "2026-12-23T07:50:46.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "調查：台灣近6成過重及肥胖兒童　未採控制體重措施",
-            "url": "https://www.cna.com.tw/news/ahel/202612230182.aspx",
-            "publishedAt": "2026-12-23T07:13:04.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1145,6 +1143,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-23T14:50:09.539Z"
+    "attemptedAt": "2026-12-23T16:44:35.604Z"
   }
 }
