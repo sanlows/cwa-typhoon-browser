@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T00:41:57.425Z",
+  "generatedAt": "2026-12-23T02:51:56.545Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-23T00:41:57.425Z",
-      "attemptedAt": "2026-12-23T00:41:56.183Z",
+      "checkedAt": "2026-12-23T02:51:56.256Z",
+      "attemptedAt": "2026-12-23T02:51:55.238Z",
       "data": {
         "counties": [
           {
@@ -787,20 +787,47 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-23T00:41:56.939Z",
-      "attemptedAt": "2026-12-23T00:41:56.214Z",
+      "checkedAt": "2026-12-23T02:51:56.545Z",
+      "attemptedAt": "2026-12-23T02:51:55.267Z",
       "data": {
-        "items": []
+        "items": [
+          {
+            "title": "12/23 10:27 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612231027",
+            "publishedAt": "2026-12-23T02:27:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          }
+        ]
       }
     },
     "local": {
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-23T00:41:56.937Z",
-      "attemptedAt": "2026-12-23T00:41:56.216Z",
+      "checkedAt": "2026-12-23T02:51:56.179Z",
+      "attemptedAt": "2026-12-23T02:51:55.268Z",
       "data": {
         "items": [
+          {
+            "title": "蔡易餘就職將簽3份福利公文　加碼重陽敬老金及生育津貼",
+            "url": "https://www.cna.com.tw/news/aloc/202612230041.aspx",
+            "publishedAt": "2026-12-23T02:13:03.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "侯友宜：卸任後續關心新北　藍白合尊重黨團自主",
+            "url": "https://www.cna.com.tw/news/aloc/202612230039.aspx",
+            "publishedAt": "2026-12-23T02:08:59.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新北市"
+            ]
+          },
           {
             "title": "陳見賢傳獲徵詢留任竹縣副縣長　鄭朝方：不分黨派",
             "url": "https://www.cna.com.tw/news/aloc/202612220322.aspx",
@@ -966,24 +993,6 @@
             "counties": [
               "臺南市"
             ]
-          },
-          {
-            "title": "彰化田中購物節　跨年晚會揭開序幕",
-            "url": "https://www.cna.com.tw/news/aloc/202612220187.aspx",
-            "publishedAt": "2026-12-22T08:24:21.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "彰化縣"
-            ]
-          },
-          {
-            "title": "議長改選前退黨　國民黨促藍敏煌、蔡旺璉說明",
-            "url": "https://www.cna.com.tw/news/aloc/202612220181.aspx",
-            "publishedAt": "2026-12-22T08:08:08.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
           }
         ]
       }
@@ -992,10 +1001,60 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-23T00:41:56.736Z",
-      "attemptedAt": "2026-12-23T00:41:56.217Z",
+      "checkedAt": "2026-12-23T02:51:55.996Z",
+      "attemptedAt": "2026-12-23T02:51:55.269Z",
       "data": {
         "items": [
+          {
+            "title": "向日葵等綠肥作物化身繽紛花海  冬季農田添美景",
+            "url": "https://www.cna.com.tw/news/ahel/202612230051.aspx",
+            "publishedAt": "2026-12-23T02:40:24.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "亞大發布AI高教行動倡議　教部：AI是工具非取代",
+            "url": "https://www.cna.com.tw/news/ahel/202612230044.aspx",
+            "publishedAt": "2026-12-23T02:24:10.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "花創中心與農試所研發　蝴蝶蘭培羅娜花徑僅3公分",
+            "url": "https://www.cna.com.tw/news/ahel/202612230043.aspx",
+            "publishedAt": "2026-12-23T02:23:07.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台中8旬翁不菸不酒嘴破半年未癒  就醫確診口腔癌",
+            "url": "https://www.cna.com.tw/news/ahel/202612230042.aspx",
+            "publishedAt": "2026-12-23T02:22:05.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺中市"
+            ]
+          },
+          {
+            "title": "育兒減工時不減薪　公教團體籲修性別平等工作法",
+            "url": "https://www.cna.com.tw/news/ahel/202612230029.aspx",
+            "publishedAt": "2026-12-23T01:44:37.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "吳德榮：25日氣溫驟降持續偏冷至28日　竹苗平地探6度",
+            "url": "https://www.cna.com.tw/news/ahel/202612230021.aspx",
+            "publishedAt": "2026-12-23T00:41:20.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "今彩539第115308期　頭獎3注中獎",
             "url": "https://www.cna.com.tw/news/ahel/202612220309.aspx",
@@ -1069,54 +1128,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "桃機二航廈出境查驗系統異常　9分鐘恢復正常",
-            "url": "https://www.cna.com.tw/news/ahel/202612220244.aspx",
-            "publishedAt": "2026-12-22T10:08:24.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "25日由北而南轉冷、強度直逼寒流　27日中部以北探9度",
-            "url": "https://www.cna.com.tw/news/ahel/202612220234.aspx",
-            "publishedAt": "2026-12-22T09:54:03.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "COVID-19疫苗接種限制放寬　確診後不用等3個月",
-            "url": "https://www.cna.com.tw/news/ahel/202612220196.aspx",
-            "publishedAt": "2026-12-22T08:55:40.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "勞動部：危險作業須先評估通報　116年元旦上路",
-            "url": "https://www.cna.com.tw/news/ahel/202612220195.aspx",
-            "publishedAt": "2026-12-22T08:52:38.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "行憲紀念日及元旦連假　高鐵尖峰自由座恐等逾1小時",
-            "url": "https://www.cna.com.tw/news/ahel/202612220191.aspx",
-            "publishedAt": "2026-12-22T08:30:29.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "茶改場推友善茶園　護山麻雀兼顧茶農收益",
-            "url": "https://www.cna.com.tw/news/ahel/202612220186.aspx",
-            "publishedAt": "2026-12-22T08:18:19.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1124,6 +1135,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-23T00:41:56.183Z"
+    "attemptedAt": "2026-12-23T02:51:55.237Z"
   }
 }
