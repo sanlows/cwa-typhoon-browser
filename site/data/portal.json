@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T00:46:06.515Z",
+  "generatedAt": "2026-12-24T01:53:10.165Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-24T00:46:06.130Z",
-      "attemptedAt": "2026-12-24T00:46:05.182Z",
+      "checkedAt": "2026-12-24T01:53:09.757Z",
+      "attemptedAt": "2026-12-24T01:53:07.881Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-24T00:46:06.515Z",
-      "attemptedAt": "2026-12-24T00:46:05.216Z",
+      "checkedAt": "2026-12-24T01:53:10.165Z",
+      "attemptedAt": "2026-12-24T01:53:07.909Z",
       "data": {
         "items": [
           {
@@ -814,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-24T00:46:05.835Z",
-      "attemptedAt": "2026-12-24T00:46:05.217Z",
+      "checkedAt": "2026-12-24T01:53:09.337Z",
+      "attemptedAt": "2026-12-24T01:53:07.910Z",
       "data": {
         "items": [
           {
@@ -993,10 +993,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-24T00:46:05.839Z",
-      "attemptedAt": "2026-12-24T00:46:05.218Z",
+      "checkedAt": "2026-12-24T01:53:09.496Z",
+      "attemptedAt": "2026-12-24T01:53:07.911Z",
       "data": {
         "items": [
+          {
+            "title": "吳德榮：明轉冷至28日清晨　竹苗平地探6度以下",
+            "url": "https://www.cna.com.tw/news/ahel/202612240023.aspx",
+            "publishedAt": "2026-12-24T00:37:51.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "消保會議通過　修正泡水車分級定義、增電動車規範",
             "url": "https://www.cna.com.tw/news/ahel/202612230360.aspx",
@@ -1136,14 +1144,6 @@
             "counties": [
               "新竹市"
             ]
-          },
-          {
-            "title": "高中英聽二試成績12/24揭曉　可擇優用於入學管道",
-            "url": "https://www.cna.com.tw/news/ahel/202612230203.aspx",
-            "publishedAt": "2026-12-23T07:51:48.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1151,6 +1151,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-24T00:46:05.182Z"
+    "attemptedAt": "2026-12-24T01:53:07.881Z"
   }
 }
