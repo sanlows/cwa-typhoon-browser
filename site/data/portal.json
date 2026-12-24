@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T07:19:55.829Z",
+  "generatedAt": "2026-12-24T07:56:46.769Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-24T07:19:55.829Z",
-      "attemptedAt": "2026-12-24T07:19:53.335Z",
+      "checkedAt": "2026-12-24T07:56:46.675Z",
+      "attemptedAt": "2026-12-24T07:56:45.520Z",
       "data": {
         "counties": [
           {
@@ -787,10 +787,18 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-24T07:19:53.971Z",
-      "attemptedAt": "2026-12-24T07:19:53.360Z",
+      "checkedAt": "2026-12-24T07:56:46.769Z",
+      "attemptedAt": "2026-12-24T07:56:45.543Z",
       "data": {
         "items": [
+          {
+            "title": "12/24 15:35 發布低溫特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612241535",
+            "publishedAt": "2026-12-24T07:35:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
           {
             "title": "12/24 10:23 發布陸上強風特報",
             "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612241023",
@@ -814,10 +822,103 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-24T07:19:53.622Z",
-      "attemptedAt": "2026-12-24T07:19:53.361Z",
+      "checkedAt": "2026-12-24T07:56:46.351Z",
+      "attemptedAt": "2026-12-24T07:56:45.544Z",
       "data": {
         "items": [
+          {
+            "title": "卸任前縣務會議　陳福海：祝願金門越來越順",
+            "url": "https://www.cna.com.tw/news/aloc/202612240199.aspx",
+            "publishedAt": "2026-12-24T07:38:10.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "金門縣"
+            ]
+          },
+          {
+            "title": "大新竹跨年晚會31日登場　300秒煙火迎新年",
+            "url": "https://www.cna.com.tw/news/ahel/202612240196.aspx",
+            "publishedAt": "2026-12-24T07:32:04.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新竹市",
+              "新竹縣"
+            ]
+          },
+          {
+            "title": "競選南投竹山鎮長失利　蔡孟娥退出國民黨",
+            "url": "https://www.cna.com.tw/news/aloc/202612240188.aspx",
+            "publishedAt": "2026-12-24T07:15:47.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "南投縣"
+            ]
+          },
+          {
+            "title": "屏東推台灣好行連6年獲優等　國際路線評比奪第一",
+            "url": "https://www.cna.com.tw/news/aloc/202612240184.aspx",
+            "publishedAt": "2026-12-24T07:10:38.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "無黨籍陳冠羽與拔耐．茹妮老王聲明　願搭配選基隆市副議長",
+            "url": "https://www.cna.com.tw/news/aloc/202612240180.aspx",
+            "publishedAt": "2026-12-24T07:07:30.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "基隆市"
+            ]
+          },
+          {
+            "title": "蔡易餘：台積電設廠千載難逢　營造嘉義黃金10年",
+            "url": "https://www.cna.com.tw/news/aloc/202612240176.aspx",
+            "publishedAt": "2026-12-24T06:56:21.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "嘉義市",
+              "嘉義縣"
+            ]
+          },
+          {
+            "title": "嘉義縣產業結構轉型　蔡易餘：已做好準備",
+            "url": "https://www.cna.com.tw/news/aloc/202612240175.aspx",
+            "publishedAt": "2026-12-24T06:56:19.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "嘉義市",
+              "嘉義縣"
+            ]
+          },
+          {
+            "title": "竹縣副縣長陳見賢是否留任　鄭朝方：不排除任何可能",
+            "url": "https://www.cna.com.tw/news/aloc/202612240170.aspx",
+            "publishedAt": "2026-12-24T06:51:09.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新竹縣"
+            ]
+          },
+          {
+            "title": "竹市12/28提高天然氣嗅劑濃度巡漏　聞到異味可通報",
+            "url": "https://www.cna.com.tw/news/aloc/202612240164.aspx",
+            "publishedAt": "2026-12-24T06:37:56.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新竹市"
+            ]
+          },
           {
             "title": "因應極端氣候　嘉縣防災綜合大樓落成啟用",
             "url": "https://www.cna.com.tw/news/aloc/202612240148.aspx",
@@ -899,79 +1000,6 @@
             "counties": [
               "基隆市"
             ]
-          },
-          {
-            "title": "康橋新竹校區攜老五老募137萬元　助獨居長者",
-            "url": "https://www.cna.com.tw/news/ahel/202612240101.aspx",
-            "publishedAt": "2026-12-24T04:12:39.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新竹市",
-              "新竹縣"
-            ]
-          },
-          {
-            "title": "清大研究揭線蟲延壽關鍵　成果登國際期刊",
-            "url": "https://www.cna.com.tw/news/ahel/202612240097.aspx",
-            "publishedAt": "2026-12-24T04:07:30.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "林國漳公布第2波人事　2法律人掌秘書處及環保局",
-            "url": "https://www.cna.com.tw/news/aloc/202612240071.aspx",
-            "publishedAt": "2026-12-24T03:37:35.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "務農半生再出發  「五五就業促進獎勵」助重返職場",
-            "url": "https://www.cna.com.tw/news/aloc/202612240068.aspx",
-            "publishedAt": "2026-12-24T03:30:29.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "遊蕩犬頭卡塑膠罐10天消瘦脫水　新北動保處助脫困",
-            "url": "https://www.cna.com.tw/news/aloc/202612240065.aspx",
-            "publishedAt": "2026-12-24T03:27:23.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新北市"
-            ]
-          },
-          {
-            "title": "低碳慢遊　知本國家森林遊樂區快速充電站啟用",
-            "url": "https://www.cna.com.tw/news/aloc/202612240052.aspx",
-            "publishedAt": "2026-12-24T02:42:55.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "北市議長選舉藍白合受矚　蔣萬安：堅持溝通到最後一刻",
-            "url": "https://www.cna.com.tw/news/aloc/202612240047.aspx",
-            "publishedAt": "2026-12-24T02:19:44.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
-          },
-          {
-            "title": "賴瑞隆高雄小內閣到位　都發局長由現任副局長王屯電代理",
-            "url": "https://www.cna.com.tw/news/aloc/202612240043.aspx",
-            "publishedAt": "2026-12-24T02:14:35.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
           }
         ]
       }
@@ -980,8 +1008,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-24T07:19:53.477Z",
-      "attemptedAt": "2026-12-24T07:19:53.362Z",
+      "checkedAt": "2026-12-24T07:56:46.312Z",
+      "attemptedAt": "2026-12-24T07:56:45.545Z",
       "data": {
         "items": [
           {
@@ -1157,6 +1185,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-24T07:19:53.335Z"
+    "attemptedAt": "2026-12-24T07:56:45.520Z"
   }
 }
