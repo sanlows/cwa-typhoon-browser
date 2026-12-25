@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T20:50:00.943Z",
+  "generatedAt": "2026-12-25T00:41:57.745Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-24T20:50:00.364Z",
-      "attemptedAt": "2026-12-24T20:49:58.915Z",
+      "checkedAt": "2026-12-25T00:41:57.009Z",
+      "attemptedAt": "2026-12-25T00:41:55.992Z",
       "data": {
         "counties": [
           {
@@ -787,14 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-24T20:50:00.943Z",
-      "attemptedAt": "2026-12-24T20:49:58.939Z",
+      "checkedAt": "2026-12-25T00:41:57.745Z",
+      "attemptedAt": "2026-12-25T00:41:56.027Z",
       "data": {
         "items": [
           {
-            "title": "12/25 04:06 發布低溫特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612250406",
-            "publishedAt": "2026-12-24T20:06:00.000Z",
+            "title": "12/25 06:21 發布低溫特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612250621",
+            "publishedAt": "2026-12-24T22:21:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
+          {
+            "title": "12/25 04:55 發布濃霧特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612250455",
+            "publishedAt": "2026-12-24T20:55:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,14 +822,6 @@
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
-          },
-          {
-            "title": "12/24 20:35 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612242035",
-            "publishedAt": "2026-12-24T12:35:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
           }
         ]
       }
@@ -830,8 +830,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-24T20:50:00.049Z",
-      "attemptedAt": "2026-12-24T20:49:58.940Z",
+      "checkedAt": "2026-12-25T00:41:56.589Z",
+      "attemptedAt": "2026-12-25T00:41:56.028Z",
       "data": {
         "items": [
           {
@@ -999,8 +999,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-24T20:50:00.050Z",
-      "attemptedAt": "2026-12-24T20:49:58.940Z",
+      "checkedAt": "2026-12-25T00:41:56.595Z",
+      "attemptedAt": "2026-12-25T00:41:56.029Z",
       "data": {
         "items": [
           {
@@ -1121,6 +1121,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-24T20:49:58.914Z"
+    "attemptedAt": "2026-12-25T00:41:55.992Z"
   }
 }
