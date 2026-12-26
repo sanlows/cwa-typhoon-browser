@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T13:28:02.365Z",
+  "generatedAt": "2026-12-26T14:25:42.594Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:28:02.365Z",
-      "attemptedAt": "2026-12-26T13:28:01.829Z",
+      "checkedAt": "2026-12-26T14:25:42.144Z",
+      "attemptedAt": "2026-12-26T14:25:40.375Z",
       "data": {
         "counties": [
           {
@@ -787,22 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:28:02.127Z",
-      "attemptedAt": "2026-12-26T13:28:01.856Z",
+      "checkedAt": "2026-12-26T14:25:42.594Z",
+      "attemptedAt": "2026-12-26T14:25:40.411Z",
       "data": {
         "items": [
           {
-            "title": "12/26 16:24 發布低溫特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612261624",
-            "publishedAt": "2026-12-26T08:24:00.000Z",
+            "title": "12/26 22:23 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612262223",
+            "publishedAt": "2026-12-26T14:23:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
           },
           {
-            "title": "12/26 16:22 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612261622",
-            "publishedAt": "2026-12-26T08:22:00.000Z",
+            "title": "12/26 16:24 發布低溫特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612261624",
+            "publishedAt": "2026-12-26T08:24:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -822,10 +822,20 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:28:02.007Z",
-      "attemptedAt": "2026-12-26T13:28:01.857Z",
+      "checkedAt": "2026-12-26T14:25:41.669Z",
+      "attemptedAt": "2026-12-26T14:25:40.413Z",
       "data": {
         "items": [
+          {
+            "title": "旅外洪文聰返鄉回饋　再捐澎湖海事百萬元育才",
+            "url": "https://www.cna.com.tw/news/aloc/202612260160.aspx",
+            "publishedAt": "2026-12-26T12:42:45.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "澎湖縣"
+            ]
+          },
           {
             "title": "賴瑞隆視察捷運黃線Y8站　要求兼顧工安與公共安全",
             "url": "https://www.cna.com.tw/news/aloc/202612260150.aspx",
@@ -1003,16 +1013,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "寒流來襲　北市社會局啟動關懷服務、開設街友臨時避寒處所",
-            "url": "https://www.cna.com.tw/news/aloc/202612260048.aspx",
-            "publishedAt": "2026-12-26T04:26:38.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
           }
         ]
       }
@@ -1021,8 +1021,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-26T13:28:02.008Z",
-      "attemptedAt": "2026-12-26T13:28:01.858Z",
+      "checkedAt": "2026-12-26T14:25:41.668Z",
+      "attemptedAt": "2026-12-26T14:25:40.414Z",
       "data": {
         "items": [
           {
@@ -1179,6 +1179,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-26T13:28:01.828Z"
+    "attemptedAt": "2026-12-26T14:25:40.374Z"
   }
 }
