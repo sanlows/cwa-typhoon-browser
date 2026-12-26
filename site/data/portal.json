@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T00:16:22.319Z",
+  "generatedAt": "2026-12-26T01:03:33.703Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:16:21.966Z",
-      "attemptedAt": "2026-12-26T00:16:21.254Z",
+      "checkedAt": "2026-12-26T01:03:33.160Z",
+      "attemptedAt": "2026-12-26T01:03:32.013Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:16:22.319Z",
-      "attemptedAt": "2026-12-26T00:16:21.281Z",
+      "checkedAt": "2026-12-26T01:03:33.703Z",
+      "attemptedAt": "2026-12-26T01:03:32.039Z",
       "data": {
         "items": [
           {
@@ -830,8 +830,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:16:21.973Z",
-      "attemptedAt": "2026-12-26T00:16:21.282Z",
+      "checkedAt": "2026-12-26T01:03:32.859Z",
+      "attemptedAt": "2026-12-26T01:03:32.041Z",
       "data": {
         "items": [
           {
@@ -1011,12 +1011,20 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-26T00:16:21.785Z",
-      "attemptedAt": "2026-12-26T00:16:21.283Z",
+      "checkedAt": "2026-12-26T01:03:32.858Z",
+      "attemptedAt": "2026-12-26T01:03:32.041Z",
       "data": {
         "items": [
           {
-            "title": "寒流來襲　宜蘭太平山飄冰霰成銀白世界",
+            "title": "18縣市低溫特報　吳德榮：27至28日清晨探6度以下",
+            "url": "https://www.cna.com.tw/news/ahel/202612260009.aspx",
+            "publishedAt": "2026-12-26T00:35:13.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "寒流來襲　宜蘭太平山飄冰霰成銀白世界[影]",
             "url": "https://www.cna.com.tw/news/ahel/202612260008.aspx",
             "publishedAt": "2026-12-25T23:53:10.000Z",
             "source": "中央通訊社",
@@ -1146,14 +1154,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "連假氣溫驟降別大意　心血管疾病年奪3.5萬命",
-            "url": "https://www.cna.com.tw/news/ahel/202612250098.aspx",
-            "publishedAt": "2026-12-25T05:17:04.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1161,6 +1161,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-26T00:16:21.254Z"
+    "attemptedAt": "2026-12-26T01:03:32.013Z"
   }
 }
