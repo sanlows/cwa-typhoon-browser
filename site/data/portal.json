@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T06:15:48.850Z",
+  "generatedAt": "2026-12-26T07:11:30.385Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-26T06:15:47.584Z",
-      "attemptedAt": "2026-12-26T06:15:46.621Z",
+      "checkedAt": "2026-12-26T07:11:30.215Z",
+      "attemptedAt": "2026-12-26T07:11:29.041Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-26T06:15:48.850Z",
-      "attemptedAt": "2026-12-26T06:15:46.650Z",
+      "checkedAt": "2026-12-26T07:11:30.385Z",
+      "attemptedAt": "2026-12-26T07:11:29.071Z",
       "data": {
         "items": [
           {
@@ -830,10 +830,60 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-26T06:15:47.183Z",
-      "attemptedAt": "2026-12-26T06:15:46.651Z",
+      "checkedAt": "2026-12-26T07:11:29.924Z",
+      "attemptedAt": "2026-12-26T07:11:29.072Z",
       "data": {
         "items": [
+          {
+            "title": "天氣寒冷　高雄市府啟動關懷機制臨時安置58人次",
+            "url": "https://www.cna.com.tw/news/aloc/202612260077.aspx",
+            "publishedAt": "2026-12-26T06:50:44.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "高雄市"
+            ]
+          },
+          {
+            "title": "新北淡水跨年迎2027  集3廟祈福印記拼煙火全景",
+            "url": "https://www.cna.com.tw/news/aloc/202612260076.aspx",
+            "publishedAt": "2026-12-26T06:36:41.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "新北市"
+            ]
+          },
+          {
+            "title": "台東116年公告土地現值　最貴和最便宜每平方公尺差逾20萬元",
+            "url": "https://www.cna.com.tw/news/aloc/202612260073.aspx",
+            "publishedAt": "2026-12-26T06:30:35.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺東縣"
+            ]
+          },
+          {
+            "title": "屏東四重溪溫泉村設計展　探索老屋與地方連結",
+            "url": "https://www.cna.com.tw/news/aloc/202612260070.aspx",
+            "publishedAt": "2026-12-26T06:17:28.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "寒流來襲　劉建國視察雲林沿海養殖業者防寒措施",
+            "url": "https://www.cna.com.tw/news/aloc/202612260066.aspx",
+            "publishedAt": "2026-12-26T06:10:20.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "雲林縣"
+            ]
+          },
           {
             "title": "新北元旦升旗迎新年　送3000份開運御守、手工皂",
             "url": "https://www.cna.com.tw/news/aloc/202612260060.aspx",
@@ -963,42 +1013,6 @@
             "counties": [
               "花蓮縣"
             ]
-          },
-          {
-            "title": "新北校園命案3週年出書　楊承勳父母盼不再有下個受害者",
-            "url": "https://www.cna.com.tw/news/aloc/202612250205.aspx",
-            "publishedAt": "2026-12-25T10:27:57.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "新北市"
-            ]
-          },
-          {
-            "title": "白沙屯媽祖東港贊境　3大神尊齊聚王船文化館信眾迎駕",
-            "url": "https://www.cna.com.tw/news/aloc/202612250201.aspx",
-            "publishedAt": "2026-12-25T10:04:48.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "彰化正副議長選舉　藍分裂投票是否違規擬考紀會處理",
-            "url": "https://www.cna.com.tw/news/aloc/202612250198.aspx",
-            "publishedAt": "2026-12-25T10:00:42.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "彰化縣"
-            ]
-          },
-          {
-            "title": "李四川上任首站視察大巨蛋基地　盼加速審查8年完工",
-            "url": "https://www.cna.com.tw/news/aloc/202612250196.aspx",
-            "publishedAt": "2026-12-25T09:51:38.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
           }
         ]
       }
@@ -1007,8 +1021,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-26T06:15:47.320Z",
-      "attemptedAt": "2026-12-26T06:15:46.652Z",
+      "checkedAt": "2026-12-26T07:11:29.930Z",
+      "attemptedAt": "2026-12-26T07:11:29.073Z",
       "data": {
         "items": [
           {
@@ -1157,6 +1171,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-26T06:15:46.621Z"
+    "attemptedAt": "2026-12-26T07:11:29.041Z"
   }
 }
