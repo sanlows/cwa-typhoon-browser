@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T22:05:27.736Z",
+  "generatedAt": "2026-12-27T01:24:19.647Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-26T22:05:27.736Z",
-      "attemptedAt": "2026-12-26T22:05:27.203Z",
+      "checkedAt": "2026-12-27T01:24:19.647Z",
+      "attemptedAt": "2026-12-27T01:24:19.103Z",
       "data": {
         "counties": [
           {
@@ -787,14 +787,14 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-26T22:05:27.653Z",
-      "attemptedAt": "2026-12-26T22:05:27.228Z",
+      "checkedAt": "2026-12-27T01:24:19.400Z",
+      "attemptedAt": "2026-12-27T01:24:19.128Z",
       "data": {
         "items": [
           {
-            "title": "12/27 04:29 發布低溫特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612270429",
-            "publishedAt": "2026-12-26T20:29:00.000Z",
+            "title": "12/27 06:29 發布低溫特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612270629",
+            "publishedAt": "2026-12-26T22:29:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -822,8 +822,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-26T22:05:27.580Z",
-      "attemptedAt": "2026-12-26T22:05:27.229Z",
+      "checkedAt": "2026-12-27T01:24:19.274Z",
+      "attemptedAt": "2026-12-27T01:24:19.129Z",
       "data": {
         "items": [
           {
@@ -1005,16 +1005,6 @@
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
-          },
-          {
-            "title": "陽明山可能下雪　北市警規劃3階段交通管制",
-            "url": "https://www.cna.com.tw/news/aloc/202612260050.aspx",
-            "publishedAt": "2026-12-26T04:37:42.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
           }
         ]
       }
@@ -1023,10 +1013,18 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-26T22:05:27.582Z",
-      "attemptedAt": "2026-12-26T22:05:27.230Z",
+      "checkedAt": "2026-12-27T01:24:19.495Z",
+      "attemptedAt": "2026-12-27T01:24:19.130Z",
       "data": {
         "items": [
+          {
+            "title": "20縣市防10度低溫　吳德榮：明天白天起回溫",
+            "url": "https://www.cna.com.tw/news/ahel/202612270018.aspx",
+            "publishedAt": "2026-12-27T00:27:23.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "台鐵新自強號柳營站出軌　估27日晨5時30分前恢復雙線通車",
             "url": "https://www.cna.com.tw/news/ahel/202612260178.aspx",
@@ -1166,14 +1164,6 @@
             "counties": [
               "宜蘭縣"
             ]
-          },
-          {
-            "title": "瘦瘦針恐傷視神經　食藥署啟動42張藥證安全性再評估",
-            "url": "https://www.cna.com.tw/news/ahel/202612260056.aspx",
-            "publishedAt": "2026-12-26T05:05:58.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1181,6 +1171,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-26T22:05:27.202Z"
+    "attemptedAt": "2026-12-27T01:24:19.103Z"
   }
 }
