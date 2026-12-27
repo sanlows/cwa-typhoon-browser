@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T01:24:19.647Z",
+  "generatedAt": "2026-12-27T02:27:49.634Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:24:19.647Z",
-      "attemptedAt": "2026-12-27T01:24:19.103Z",
+      "checkedAt": "2026-12-27T02:27:49.617Z",
+      "attemptedAt": "2026-12-27T02:27:48.410Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:24:19.400Z",
-      "attemptedAt": "2026-12-27T01:24:19.128Z",
+      "checkedAt": "2026-12-27T02:27:49.634Z",
+      "attemptedAt": "2026-12-27T02:27:48.445Z",
       "data": {
         "items": [
           {
@@ -822,8 +822,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:24:19.274Z",
-      "attemptedAt": "2026-12-27T01:24:19.129Z",
+      "checkedAt": "2026-12-27T02:27:49.174Z",
+      "attemptedAt": "2026-12-27T02:27:48.446Z",
       "data": {
         "items": [
           {
@@ -1013,10 +1013,34 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-27T01:24:19.495Z",
-      "attemptedAt": "2026-12-27T01:24:19.130Z",
+      "checkedAt": "2026-12-27T02:27:49.249Z",
+      "attemptedAt": "2026-12-27T02:27:48.447Z",
       "data": {
         "items": [
+          {
+            "title": "急凍下探10度以下　抗寒護肺4招迎跨年",
+            "url": "https://www.cna.com.tw/news/ahel/202612270029.aspx",
+            "publishedAt": "2026-12-27T02:05:48.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "行憲紀念日收假日 國5上午估湧北返車潮",
+            "url": "https://www.cna.com.tw/news/ahel/202612270021.aspx",
+            "publishedAt": "2026-12-27T01:04:30.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台鐵新自強號柳營站出軌　上午9時恢復雙線雙向通車",
+            "url": "https://www.cna.com.tw/news/ahel/202612270019.aspx",
+            "publishedAt": "2026-12-27T00:58:25.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "20縣市防10度低溫　吳德榮：明天白天起回溫",
             "url": "https://www.cna.com.tw/news/ahel/202612270018.aspx",
@@ -1136,34 +1160,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "台鐵新自強號柳營站出軌　旅客改乘、單線雙向行車",
-            "url": "https://www.cna.com.tw/news/ahel/202612260098.aspx",
-            "publishedAt": "2026-12-26T08:34:30.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台鐵新自強號台南柳營站出軌　暫單線雙向行車",
-            "url": "https://www.cna.com.tw/news/ahel/202612260087.aspx",
-            "publishedAt": "2026-12-26T07:49:06.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "臺南市"
-            ]
-          },
-          {
-            "title": "宜蘭太平山飄冰霰　吸逾4200人欣賞銀白世界",
-            "url": "https://www.cna.com.tw/news/ahel/202612260075.aspx",
-            "publishedAt": "2026-12-26T06:35:39.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "宜蘭縣"
-            ]
           }
         ]
       }
@@ -1171,6 +1167,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-27T01:24:19.103Z"
+    "attemptedAt": "2026-12-27T02:27:48.410Z"
   }
 }
