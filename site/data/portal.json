@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T00:55:57.556Z",
+  "generatedAt": "2026-12-28T02:46:11.939Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-28T00:55:57.556Z",
-      "attemptedAt": "2026-12-28T00:55:56.445Z",
+      "checkedAt": "2026-12-28T02:46:11.180Z",
+      "attemptedAt": "2026-12-28T02:46:10.199Z",
       "data": {
         "counties": [
           {
@@ -787,30 +787,14 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-28T00:55:57.507Z",
-      "attemptedAt": "2026-12-28T00:55:56.472Z",
+      "checkedAt": "2026-12-28T02:46:11.939Z",
+      "attemptedAt": "2026-12-28T02:46:10.222Z",
       "data": {
         "items": [
           {
-            "title": "12/28 06:35 發布低溫特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612280635",
-            "publishedAt": "2026-12-27T22:35:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          },
-          {
-            "title": "12/28 04:21 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612280421",
-            "publishedAt": "2026-12-27T20:21:00.000Z",
-            "source": "中央氣象署",
-            "category": "官方發布／解除",
-            "counties": []
-          },
-          {
-            "title": "12/28 00:08 發布長浪即時訊息",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W37.html?T=202612280008",
-            "publishedAt": "2026-12-27T16:08:00.000Z",
+            "title": "12/28 10:27 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612281027",
+            "publishedAt": "2026-12-28T02:27:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -822,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-28T00:55:57.289Z",
-      "attemptedAt": "2026-12-28T00:55:56.473Z",
+      "checkedAt": "2026-12-28T02:46:10.895Z",
+      "attemptedAt": "2026-12-28T02:46:10.223Z",
       "data": {
         "items": [
           {
@@ -1000,10 +984,21 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-28T00:55:57.493Z",
-      "attemptedAt": "2026-12-28T00:55:56.474Z",
+      "checkedAt": "2026-12-28T02:46:10.854Z",
+      "attemptedAt": "2026-12-28T02:46:10.223Z",
       "data": {
         "items": [
+          {
+            "title": "新竹關西清晨7度　吳德榮：今至30日逐漸回溫",
+            "url": "https://www.cna.com.tw/news/ahel/202612280013.aspx",
+            "publishedAt": "2026-12-28T00:10:57.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "新竹市",
+              "新竹縣"
+            ]
+          },
           {
             "title": "行憲連假收假日湧北返車潮　國道部分路段壅塞",
             "url": "https://www.cna.com.tw/news/ahel/202612270147.aspx",
@@ -1128,22 +1123,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "廚餘能源化　業者擴大處理量能、增加據點",
-            "url": "https://www.cna.com.tw/news/ahel/202612270046.aspx",
-            "publishedAt": "2026-12-27T03:15:24.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "廚餘處理　國際多採能源化、資源化",
-            "url": "https://www.cna.com.tw/news/ahel/202612270044.aspx",
-            "publishedAt": "2026-12-27T03:13:20.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1151,6 +1130,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-28T00:55:56.445Z"
+    "attemptedAt": "2026-12-28T02:46:10.199Z"
   }
 }
