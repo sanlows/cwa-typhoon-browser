@@ -1,28 +1,18 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T03:36:58.110Z",
+  "generatedAt": "2026-12-29T09:58:03.412Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:36:57.554Z",
-      "attemptedAt": "2026-12-29T03:36:56.195Z",
+      "checkedAt": "2026-12-29T09:58:03.412Z",
+      "attemptedAt": "2026-12-29T09:58:02.873Z",
       "data": {
         "counties": [
           {
             "name": "嘉義縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲短暫雨",
-                "code": "8",
-                "minT": 20,
-                "maxT": 23,
-                "pop": 50,
-                "comfort": "稍有寒意至舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -42,22 +32,22 @@
                 "maxT": 25,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 17,
+                "maxT": 21,
+                "pop": 0,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "新北市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰短暫雨",
-                "code": "9",
-                "minT": 18,
-                "maxT": 18,
-                "pop": 100,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -77,22 +67,22 @@
                 "maxT": 26,
                 "pop": 30,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰天",
+                "code": "7",
+                "minT": 18,
+                "maxT": 21,
+                "pop": 20,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "嘉義市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲短暫雨",
-                "code": "8",
-                "minT": 20,
-                "maxT": 23,
-                "pop": 50,
-                "comfort": "稍有寒意至舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -112,22 +102,22 @@
                 "maxT": 26,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 16,
+                "maxT": 21,
+                "pop": 0,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "新竹縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 18,
-                "maxT": 18,
-                "pop": 90,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -147,22 +137,22 @@
                 "maxT": 23,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰天",
+                "code": "7",
+                "minT": 17,
+                "maxT": 19,
+                "pop": 20,
+                "comfort": "稍有寒意"
               }
             ]
           },
           {
             "name": "新竹市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 17,
-                "maxT": 18,
-                "pop": 90,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -182,22 +172,22 @@
                 "maxT": 22,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰天",
+                "code": "7",
+                "minT": 17,
+                "maxT": 19,
+                "pop": 20,
+                "comfort": "稍有寒意"
               }
             ]
           },
           {
             "name": "臺北市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 18,
-                "maxT": 19,
-                "pop": 100,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -211,11 +201,21 @@
               {
                 "start": "2026-12-30 06:00:00",
                 "end": "2026-12-30 18:00:00",
-                "condition": "晴時多雲",
-                "code": "2",
+                "condition": "多雲短暫雨",
+                "code": "8",
                 "minT": 18,
-                "maxT": 27,
-                "pop": 20,
+                "maxT": 26,
+                "pop": 30,
+                "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰短暫雨",
+                "code": "11",
+                "minT": 18,
+                "maxT": 21,
+                "pop": 30,
                 "comfort": "稍有寒意至舒適"
               }
             ]
@@ -224,21 +224,11 @@
             "name": "臺南市",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰",
-                "code": "5",
-                "minT": 20,
-                "maxT": 23,
-                "pop": 20,
-                "comfort": "舒適"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "晴時多雲",
                 "code": "2",
-                "minT": 17,
+                "minT": 18,
                 "maxT": 20,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
@@ -248,9 +238,19 @@
                 "end": "2026-12-30 18:00:00",
                 "condition": "晴時多雲",
                 "code": "2",
-                "minT": 17,
+                "minT": 18,
                 "maxT": 24,
                 "pop": 10,
+                "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 17,
+                "maxT": 21,
+                "pop": 0,
                 "comfort": "稍有寒意至舒適"
               }
             ]
@@ -259,33 +259,33 @@
             "name": "宜蘭縣",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 20,
-                "maxT": 21,
-                "pop": 80,
-                "comfort": "舒適"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "陰短暫雨",
                 "code": "11",
-                "minT": 19,
+                "minT": 18,
                 "maxT": 20,
                 "pop": 80,
-                "comfort": "稍有寒意至舒適"
+                "comfort": "稍有寒意"
               },
               {
                 "start": "2026-12-30 06:00:00",
                 "end": "2026-12-30 18:00:00",
                 "condition": "多雲短暫雨",
                 "code": "8",
-                "minT": 19,
+                "minT": 18,
                 "maxT": 26,
                 "pop": 40,
+                "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 18,
+                "maxT": 22,
+                "pop": 10,
                 "comfort": "稍有寒意至舒適"
               }
             ]
@@ -293,16 +293,6 @@
           {
             "name": "苗栗縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰短暫雨",
-                "code": "9",
-                "minT": 18,
-                "maxT": 19,
-                "pop": 90,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -322,22 +312,22 @@
                 "maxT": 23,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰天",
+                "code": "7",
+                "minT": 17,
+                "maxT": 19,
+                "pop": 20,
+                "comfort": "稍有寒意"
               }
             ]
           },
           {
             "name": "雲林縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰短暫雨",
-                "code": "9",
-                "minT": 19,
-                "maxT": 22,
-                "pop": 60,
-                "comfort": "稍有寒意至舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -357,22 +347,22 @@
                 "maxT": 24,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "多雲",
+                "code": "4",
+                "minT": 17,
+                "maxT": 20,
+                "pop": 0,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "花蓮縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰天",
-                "code": "7",
-                "minT": 21,
-                "maxT": 22,
-                "pop": 20,
-                "comfort": "舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -392,6 +382,16 @@
                 "maxT": 25,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "多雲短暫雨",
+                "code": "8",
+                "minT": 20,
+                "maxT": 23,
+                "pop": 40,
+                "comfort": "舒適"
               }
             ]
           },
@@ -399,22 +399,12 @@
             "name": "臺中市",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰短暫雨",
-                "code": "9",
-                "minT": 19,
-                "maxT": 21,
-                "pop": 70,
-                "comfort": "稍有寒意至舒適"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "陰時多雲短暫雨",
                 "code": "10",
                 "minT": 18,
-                "maxT": 19,
+                "maxT": 20,
                 "pop": 80,
                 "comfort": "稍有寒意"
               },
@@ -427,22 +417,22 @@
                 "maxT": 24,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 18,
+                "maxT": 21,
+                "pop": 0,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "臺東縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 21,
-                "maxT": 22,
-                "pop": 60,
-                "comfort": "舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -460,6 +450,16 @@
                 "code": "3",
                 "minT": 21,
                 "maxT": 26,
+                "pop": 10,
+                "comfort": "舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 20,
+                "maxT": 23,
                 "pop": 10,
                 "comfort": "舒適"
               }
@@ -469,16 +469,6 @@
             "name": "桃園市",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲時陰短暫雨",
-                "code": "9",
-                "minT": 17,
-                "maxT": 18,
-                "pop": 100,
-                "comfort": "稍有寒意"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "陰短暫雨",
@@ -497,6 +487,16 @@
                 "maxT": 25,
                 "pop": 40,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰短暫雨",
+                "code": "11",
+                "minT": 17,
+                "maxT": 20,
+                "pop": 30,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
@@ -504,21 +504,11 @@
             "name": "南投縣",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲短暫雨",
-                "code": "8",
-                "minT": 20,
-                "maxT": 22,
-                "pop": 60,
-                "comfort": "稍有寒意至舒適"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "陰時多雲短暫雨",
                 "code": "10",
-                "minT": 18,
+                "minT": 17,
                 "maxT": 20,
                 "pop": 60,
                 "comfort": "稍有寒意"
@@ -528,8 +518,18 @@
                 "end": "2026-12-30 18:00:00",
                 "condition": "晴時多雲",
                 "code": "2",
-                "minT": 18,
+                "minT": 17,
                 "maxT": 25,
+                "pop": 10,
+                "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 17,
+                "maxT": 21,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
               }
@@ -538,16 +538,6 @@
           {
             "name": "高雄市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "晴時多雲",
-                "code": "2",
-                "minT": 23,
-                "maxT": 25,
-                "pop": 20,
-                "comfort": "舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -567,6 +557,16 @@
                 "maxT": 26,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 20,
+                "maxT": 24,
+                "pop": 0,
+                "comfort": "舒適"
               }
             ]
           },
@@ -574,22 +574,12 @@
             "name": "金門縣",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 15,
-                "maxT": 16,
-                "pop": 40,
-                "comfort": "寒冷至稍有寒意"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "陰時多雲",
                 "code": "6",
                 "minT": 15,
-                "maxT": 16,
+                "maxT": 15,
                 "pop": 20,
                 "comfort": "寒冷"
               },
@@ -602,6 +592,16 @@
                 "maxT": 19,
                 "pop": 10,
                 "comfort": "寒冷至稍有寒意"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 14,
+                "maxT": 16,
+                "pop": 10,
+                "comfort": "寒冷至稍有寒意"
               }
             ]
           },
@@ -609,21 +609,11 @@
             "name": "屏東縣",
             "periods": [
               {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲",
-                "code": "4",
-                "minT": 23,
-                "maxT": 25,
-                "pop": 20,
-                "comfort": "舒適"
-              },
-              {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
                 "condition": "晴時多雲",
                 "code": "2",
-                "minT": 19,
+                "minT": 18,
                 "maxT": 23,
                 "pop": 20,
                 "comfort": "稍有寒意至舒適"
@@ -633,9 +623,19 @@
                 "end": "2026-12-30 18:00:00",
                 "condition": "晴時多雲",
                 "code": "2",
-                "minT": 19,
+                "minT": 18,
                 "maxT": 28,
                 "pop": 10,
+                "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 19,
+                "maxT": 25,
+                "pop": 0,
                 "comfort": "稍有寒意至舒適"
               }
             ]
@@ -643,16 +643,6 @@
           {
             "name": "基隆市",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 19,
-                "maxT": 20,
-                "pop": 100,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -672,22 +662,22 @@
                 "maxT": 24,
                 "pop": 50,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "陰時多雲",
+                "code": "6",
+                "minT": 17,
+                "maxT": 20,
+                "pop": 10,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "澎湖縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 19,
-                "maxT": 19,
-                "pop": 80,
-                "comfort": "稍有寒意"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -707,22 +697,22 @@
                 "maxT": 21,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 19,
+                "maxT": 19,
+                "pop": 0,
+                "comfort": "稍有寒意"
               }
             ]
           },
           {
             "name": "彰化縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "多雲短暫雨",
-                "code": "8",
-                "minT": 19,
-                "maxT": 21,
-                "pop": 70,
-                "comfort": "稍有寒意至舒適"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -742,22 +732,22 @@
                 "maxT": 23,
                 "pop": 10,
                 "comfort": "稍有寒意至舒適"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "多雲",
+                "code": "4",
+                "minT": 17,
+                "maxT": 20,
+                "pop": 0,
+                "comfort": "稍有寒意至舒適"
               }
             ]
           },
           {
             "name": "連江縣",
             "periods": [
-              {
-                "start": "2026-12-29 12:00:00",
-                "end": "2026-12-29 18:00:00",
-                "condition": "陰短暫雨",
-                "code": "11",
-                "minT": 13,
-                "maxT": 14,
-                "pop": 70,
-                "comfort": "寒冷"
-              },
               {
                 "start": "2026-12-29 18:00:00",
                 "end": "2026-12-30 06:00:00",
@@ -777,6 +767,16 @@
                 "maxT": 16,
                 "pop": 20,
                 "comfort": "寒冷至稍有寒意"
+              },
+              {
+                "start": "2026-12-30 18:00:00",
+                "end": "2026-12-31 06:00:00",
+                "condition": "晴時多雲",
+                "code": "2",
+                "minT": 13,
+                "maxT": 14,
+                "pop": 10,
+                "comfort": "寒冷"
               }
             ]
           }
@@ -787,14 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:36:58.110Z",
-      "attemptedAt": "2026-12-29T03:36:56.230Z",
+      "checkedAt": "2026-12-29T09:58:03.293Z",
+      "attemptedAt": "2026-12-29T09:58:02.901Z",
       "data": {
         "items": [
           {
-            "title": "12/29 10:31 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612291031",
-            "publishedAt": "2026-12-29T02:31:00.000Z",
+            "title": "12/29 17:05 發布濃霧特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612291705",
+            "publishedAt": "2026-12-29T09:05:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
+          {
+            "title": "12/29 16:28 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612291628",
+            "publishedAt": "2026-12-29T08:28:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -806,25 +814,32 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:36:57.245Z",
-      "attemptedAt": "2026-12-29T03:36:56.231Z",
+      "checkedAt": "2026-12-29T09:58:03.050Z",
+      "attemptedAt": "2026-12-29T09:58:02.902Z",
       "data": {
         "items": [
           {
-            "title": "大福航運停航　屏東縣府協調加開小琉球往東港首班船",
-            "url": "https://www.cna.com.tw/news/aloc/202612280300.aspx",
-            "publishedAt": "2026-12-28T13:12:18.000Z",
+            "title": "大安高工：116年合作社中午維持營業　但不賣零食",
+            "url": "https://www.cna.com.tw/news/aloc/202612290218.aspx",
+            "publishedAt": "2026-12-29T08:43:18.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "議員指公托收托率不佳　北市社會局：確保品質分批收托",
+            "url": "https://www.cna.com.tw/news/aloc/202612290214.aspx",
+            "publishedAt": "2026-12-29T08:37:09.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "屏東縣",
-              "臺東縣"
+              "臺北市"
             ]
           },
           {
-            "title": "基隆捷運2階可行性評估　麥金路案最適擬設4站",
-            "url": "https://www.cna.com.tw/news/aloc/202612280293.aspx",
-            "publishedAt": "2026-12-28T12:41:03.000Z",
+            "title": "基隆元旦升旗送限量國旗圍巾  轉運站大頂棚迎曙光",
+            "url": "https://www.cna.com.tw/news/aloc/202612290211.aspx",
+            "publishedAt": "2026-12-29T08:19:03.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
@@ -832,133 +847,45 @@
             ]
           },
           {
-            "title": "盧秀燕台中發放光榮台灣明信片　盼恢復善良精神",
-            "url": "https://www.cna.com.tw/news/aloc/202612280286.aspx",
-            "publishedAt": "2026-12-28T12:20:48.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺中市"
-            ]
-          },
-          {
-            "title": "北市強化學校午餐品質　教育局長張明文將設食安小組",
-            "url": "https://www.cna.com.tw/news/aloc/202612280280.aspx",
-            "publishedAt": "2026-12-28T11:52:35.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺北市"
-            ]
-          },
-          {
-            "title": "東海大學日文課教師遭控性話題言論　校方移送性平會並暫停授課",
-            "url": "https://www.cna.com.tw/news/aloc/202612280261.aspx",
-            "publishedAt": "2026-12-28T11:11:54.000Z",
+            "title": "議員批登革熱噴藥未公告　賴瑞隆：已要求落實通知",
+            "url": "https://www.cna.com.tw/news/aloc/202612290208.aspx",
+            "publishedAt": "2026-12-29T08:14:56.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
           },
           {
-            "title": "台中機場跑道破損緊急修補　5架次航班受影響",
-            "url": "https://www.cna.com.tw/news/aloc/202612280254.aspx",
-            "publishedAt": "2026-12-28T10:58:40.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺中市"
-            ]
-          },
-          {
-            "title": "乳房腫塊3個月增大3倍　女子確診罕見葉狀瘤",
-            "url": "https://www.cna.com.tw/news/ahel/202612280239.aspx",
-            "publishedAt": "2026-12-28T10:22:07.000Z",
+            "title": "國民運動中心委外將期滿　基市府收回閉館體檢",
+            "url": "https://www.cna.com.tw/news/aloc/202612290201.aspx",
+            "publishedAt": "2026-12-29T08:03:41.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
           },
           {
-            "title": "北市國小排球教練遭控施暴　校方採隔離措施並將啟動調查",
-            "url": "https://www.cna.com.tw/news/aloc/202612280223.aspx",
-            "publishedAt": "2026-12-28T09:52:31.000Z",
+            "title": "羊肉湯混雜報紙　宜蘭知名店家遭勒令限期改善",
+            "url": "https://www.cna.com.tw/news/ahel/202612290199.aspx",
+            "publishedAt": "2026-12-29T08:03:37.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "臺北市"
+              "宜蘭縣"
             ]
           },
           {
-            "title": "合作社中午將停止營業　大安高工：避免學生以零食飲料替代正餐",
-            "url": "https://www.cna.com.tw/news/aloc/202612280197.aspx",
-            "publishedAt": "2026-12-28T09:18:36.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "屏東縣116年公告土地現值　太平洋百貨3度蟬聯地王",
-            "url": "https://www.cna.com.tw/news/aloc/202612280182.aspx",
-            "publishedAt": "2026-12-28T08:37:02.000Z",
+            "title": "公路局養護澎湖縣道　116年起澎湖縣政府接手",
+            "url": "https://www.cna.com.tw/news/aloc/202612290192.aspx",
+            "publishedAt": "2026-12-29T07:47:22.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "屏東縣",
-              "臺東縣"
+              "澎湖縣"
             ]
           },
           {
-            "title": "北市元旦升旗路跑　仁愛路、基隆路清晨交管",
-            "url": "https://www.cna.com.tw/news/aloc/202612280172.aspx",
-            "publishedAt": "2026-12-28T08:12:41.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "基隆市",
-              "臺北市"
-            ]
-          },
-          {
-            "title": "桃園殯葬管理處116年元旦成立　斥資28.8億推服務升級",
-            "url": "https://www.cna.com.tw/news/aloc/202612280168.aspx",
-            "publishedAt": "2026-12-28T08:09:32.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "桃園市"
-            ]
-          },
-          {
-            "title": "彰化立委補選　國民黨4人先民調再協調",
-            "url": "https://www.cna.com.tw/news/aloc/202612280164.aspx",
-            "publishedAt": "2026-12-28T08:02:24.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "彰化縣"
-            ]
-          },
-          {
-            "title": "台東鹿野生育補助明年加碼  3萬提高至5萬元",
-            "url": "https://www.cna.com.tw/news/aloc/202612280154.aspx",
-            "publishedAt": "2026-12-28T07:41:03.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺東縣"
-            ]
-          },
-          {
-            "title": "中友藝術季雙主題大秀　面白大丈夫、風動室內樂團演出",
-            "url": "https://www.cna.com.tw/news/aloc/202612280144.aspx",
-            "publishedAt": "2026-12-28T07:09:41.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "竹縣元旦新制　醫療凍卵補助、無主路殺犬貓統一火化",
-            "url": "https://www.cna.com.tw/news/aloc/202612280136.aspx",
-            "publishedAt": "2026-12-28T06:53:24.000Z",
+            "title": "竹縣元旦升旗　限量2027份洗沐露等送民眾",
+            "url": "https://www.cna.com.tw/news/aloc/202612290191.aspx",
+            "publishedAt": "2026-12-29T07:44:20.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
@@ -966,19 +893,47 @@
             ]
           },
           {
-            "title": "台中華美街水管破裂　水公司漏夜搶修午後恢復供水",
-            "url": "https://www.cna.com.tw/news/aloc/202612280135.aspx",
-            "publishedAt": "2026-12-28T06:52:22.000Z",
+            "title": "彰化元旦升旗活動　完成任務兌換國旗方巾等小物",
+            "url": "https://www.cna.com.tw/news/aloc/202612290184.aspx",
+            "publishedAt": "2026-12-29T07:35:05.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "臺中市"
+              "彰化縣"
             ]
           },
           {
-            "title": "搶攻年節禮品商機　高雄首選蜜棗禮盒開放預購",
-            "url": "https://www.cna.com.tw/news/aloc/202612280133.aspx",
-            "publishedAt": "2026-12-28T06:48:17.000Z",
+            "title": "林國漳首度主持縣務會議　強調廉潔是不能退讓的底線",
+            "url": "https://www.cna.com.tw/news/aloc/202612290182.aspx",
+            "publishedAt": "2026-12-29T07:27:01.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "屏東來義鄉南和衛生室重建動土　預計2027年底完工",
+            "url": "https://www.cna.com.tw/news/aloc/202612290172.aspx",
+            "publishedAt": "2026-12-29T07:11:40.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "胡珊珊號召親友捐棉被　20年不間斷送暖雲林家扶",
+            "url": "https://www.cna.com.tw/news/aloc/202612290167.aspx",
+            "publishedAt": "2026-12-29T07:02:29.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "雲林縣"
+            ]
+          },
+          {
+            "title": "高雄跨年晚會粉絲提前卡位　市府籲保暖與注意安全",
+            "url": "https://www.cna.com.tw/news/aloc/202612290163.aspx",
+            "publishedAt": "2026-12-29T06:54:21.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
@@ -986,20 +941,67 @@
             ]
           },
           {
-            "title": "嘉義慈協攜手NPO Channel 「集食送愛」助經濟弱勢",
-            "url": "https://www.cna.com.tw/news/aloc/202612280130.aspx",
-            "publishedAt": "2026-12-28T06:35:11.000Z",
+            "title": "高雄登革熱噴藥未預告惹議　衛生局：未來統一公告",
+            "url": "https://www.cna.com.tw/news/aloc/202612290160.aspx",
+            "publishedAt": "2026-12-29T06:45:14.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": [
-              "嘉義市",
-              "嘉義縣"
+              "高雄市"
             ]
           },
           {
-            "title": "何欣純新一波小內閣　社會局長林資芮、客委會主委謝子涵",
-            "url": "https://www.cna.com.tw/news/aloc/202612280125.aspx",
-            "publishedAt": "2026-12-28T06:24:00.000Z",
+            "title": "跨年夜貓纜延長營運　兒童新樂園與紐西蘭同步倒數放煙火",
+            "url": "https://www.cna.com.tw/news/aloc/202612290158.aspx",
+            "publishedAt": "2026-12-29T06:42:10.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": []
+          },
+          {
+            "title": "桃園工地標示牌涉偽造建照號碼　建管處移送法辦",
+            "url": "https://www.cna.com.tw/news/aloc/202612290157.aspx",
+            "publishedAt": "2026-12-29T06:33:08.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "桃園市"
+            ]
+          },
+          {
+            "title": "綠營議員勸進選立委　張峻：考慮為花蓮再拚一次",
+            "url": "https://www.cna.com.tw/news/aloc/202612290154.aspx",
+            "publishedAt": "2026-12-29T06:30:01.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "花蓮縣"
+            ]
+          },
+          {
+            "title": "台中市育兒租金補貼  元旦起受理申請",
+            "url": "https://www.cna.com.tw/news/aloc/202612290144.aspx",
+            "publishedAt": "2026-12-29T06:11:40.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺中市"
+            ]
+          },
+          {
+            "title": "高雄市立委補選　賴瑞隆：尊重黨主席徵召",
+            "url": "https://www.cna.com.tw/news/aloc/202612290140.aspx",
+            "publishedAt": "2026-12-29T06:03:31.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "高雄市"
+            ]
+          },
+          {
+            "title": "上任首次市政會議　賴瑞隆要求團隊提未來願景",
+            "url": "https://www.cna.com.tw/news/aloc/202612290139.aspx",
+            "publishedAt": "2026-12-29T06:02:29.000Z",
             "source": "中央通訊社",
             "category": "地方",
             "counties": []
@@ -1011,30 +1013,80 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:36:57.105Z",
-      "attemptedAt": "2026-12-29T03:36:56.232Z",
+      "checkedAt": "2026-12-29T09:58:03.051Z",
+      "attemptedAt": "2026-12-29T09:58:02.903Z",
       "data": {
         "items": [
           {
-            "title": "公私立大專40碩博班註冊掛零　中山大學7班最多",
-            "url": "https://www.cna.com.tw/news/ahel/202612290055.aspx",
-            "publishedAt": "2026-12-29T03:07:26.000Z",
+            "title": "M痘Ib型不只性接觸傳播　密切皮膚接觸共用汙染寢具恐感染",
+            "url": "https://www.cna.com.tw/news/ahel/202612290207.aspx",
+            "publishedAt": "2026-12-29T08:09:54.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "元旦連假訂房率平均56.75%  7縣市破5成",
-            "url": "https://www.cna.com.tw/news/ahel/202612290039.aspx",
-            "publishedAt": "2026-12-29T02:18:51.000Z",
+            "title": "瑤瑤宣導國道疏運服裝掀討論　高公局：民眾意見將納考量",
+            "url": "https://www.cna.com.tw/news/ahel/202612290205.aspx",
+            "publishedAt": "2026-12-29T08:06:50.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "115學年3所大專註冊率低於6成　台東專科35.48%最低",
-            "url": "https://www.cna.com.tw/news/ahel/202612290036.aspx",
-            "publishedAt": "2026-12-29T02:10:45.000Z",
+            "title": "羊肉湯混雜報紙　宜蘭知名店家遭勒令限期改善",
+            "url": "https://www.cna.com.tw/news/ahel/202612290199.aspx",
+            "publishedAt": "2026-12-29T08:03:37.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "宜蘭縣"
+            ]
+          },
+          {
+            "title": "餐飲業購買廚餘機補助50%　彭啓明：須配合避免漲價",
+            "url": "https://www.cna.com.tw/news/ahel/202612290185.aspx",
+            "publishedAt": "2026-12-29T07:36:07.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "職缺月薪揭露門檻升至5萬元　勞動部擬動態調整機制",
+            "url": "https://www.cna.com.tw/news/ahel/202612290179.aspx",
+            "publishedAt": "2026-12-29T07:18:54.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "流感重症3個月破千例近10年最嚴峻　估跨年後疫情再升",
+            "url": "https://www.cna.com.tw/news/ahel/202612290174.aspx",
+            "publishedAt": "2026-12-29T07:13:44.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "法務部啟動三大執法機制　嚴防非洲豬瘟防疫破口",
+            "url": "https://www.cna.com.tw/news/ahel/202612290162.aspx",
+            "publishedAt": "2026-12-29T06:53:19.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "中華郵政連2年獲利破百億　員工獎金最高可領4.4個月",
+            "url": "https://www.cna.com.tw/news/ahel/202612290159.aspx",
+            "publishedAt": "2026-12-29T06:43:12.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "台東專科學校註冊率僅3成　教部：拓展生源不停辦",
+            "url": "https://www.cna.com.tw/news/ahel/202612290150.aspx",
+            "publishedAt": "2026-12-29T06:20:53.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": [
@@ -1042,123 +1094,75 @@
             ]
           },
           {
-            "title": "肺癌連4年登10大癌症榜首　113年近14萬人罹癌",
-            "url": "https://www.cna.com.tw/news/ahel/202612290034.aspx",
-            "publishedAt": "2026-12-29T02:01:40.000Z",
+            "title": "秘魯進口藍莓發現不得檢出農藥　全數退運銷毀",
+            "url": "https://www.cna.com.tw/news/ahel/202612290132.aspx",
+            "publishedAt": "2026-12-29T05:49:15.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "116年育兒新制懶人包　產假14週、育兒假60天",
-            "url": "https://www.cna.com.tw/news/ahel/202612290023.aspx",
-            "publishedAt": "2026-12-29T00:53:16.000Z",
+            "title": "全面禁廚餘養豬　116年元旦起連3天檢警環農聯合稽查",
+            "url": "https://www.cna.com.tw/news/ahel/202612290130.aspx",
+            "publishedAt": "2026-12-29T05:41:10.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "吳德榮：跨年夜大台北、東部轉偶雨　元旦起冷空氣漸進式南下",
-            "url": "https://www.cna.com.tw/news/ahel/202612290019.aspx",
-            "publishedAt": "2026-12-29T00:31:07.000Z",
+            "title": "勞保紓困貸款受理至1/4  已逾14萬件申貸",
+            "url": "https://www.cna.com.tw/news/ahel/202612290126.aspx",
+            "publishedAt": "2026-12-29T05:37:02.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "新北捷運跨年不打烊　12/31連續營運42小時",
+            "url": "https://www.cna.com.tw/news/ahel/202612290122.aspx",
+            "publishedAt": "2026-12-29T05:31:53.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": [
-              "臺北市"
+              "新北市"
             ]
           },
           {
-            "title": "今彩539第115313期　頭獎2注中獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612280311.aspx",
-            "publishedAt": "2026-12-28T14:05:47.000Z",
+            "title": "中華郵政推無人機智慧物流　116年30架分批投入9路線",
+            "url": "https://www.cna.com.tw/news/ahel/202612290117.aspx",
+            "publishedAt": "2026-12-29T05:23:43.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "威力彩第115104期　頭獎槓龜",
-            "url": "https://www.cna.com.tw/news/ahel/202612280309.aspx",
-            "publishedAt": "2026-12-28T14:03:43.000Z",
+            "title": "攝護腺癌發生率超越肝癌  篩檢擬116年6縣市試辦",
+            "url": "https://www.cna.com.tw/news/ahel/202612290104.aspx",
+            "publishedAt": "2026-12-29T04:54:11.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "威力彩第115104期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612280296.aspx",
-            "publishedAt": "2026-12-28T12:52:10.000Z",
+            "title": "私校工會：選校不能只看註冊率　還要注意財務、名額",
+            "url": "https://www.cna.com.tw/news/ahel/202612290097.aspx",
+            "publishedAt": "2026-12-29T04:36:56.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "今彩539第115313期開獎",
-            "url": "https://www.cna.com.tw/news/ahel/202612280295.aspx",
-            "publishedAt": "2026-12-28T12:46:07.000Z",
+            "title": "工會指公幼薪資計算出錯　教育部：年底前將修正",
+            "url": "https://www.cna.com.tw/news/ahel/202612290087.aspx",
+            "publishedAt": "2026-12-29T04:06:34.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
           },
           {
-            "title": "台鐵：1933正常　車廂緊急通話未接通原因待查",
-            "url": "https://www.cna.com.tw/news/ahel/202612280284.aspx",
-            "publishedAt": "2026-12-28T12:16:44.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "AI世代下　學者憂新聞媒體經營更困難",
-            "url": "https://www.cna.com.tw/news/ahel/202612280278.aspx",
-            "publishedAt": "2026-12-28T11:46:31.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "凡事問AI　中央社被引用率第1、4大平台覆蓋率居各媒體之冠[影]",
-            "url": "https://www.cna.com.tw/news/ahel/202612280268.aspx",
-            "publishedAt": "2026-12-28T11:23:09.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "長榮航空年終獎金6個月  工會：失望",
-            "url": "https://www.cna.com.tw/news/ahel/202612280259.aspx",
-            "publishedAt": "2026-12-28T11:09:50.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "暗網傳售病患個資　衛福部助診所查證強化資安",
-            "url": "https://www.cna.com.tw/news/ahel/202612280245.aspx",
-            "publishedAt": "2026-12-28T10:44:20.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "消基會籲叫車平台動態計價納監理　交通部：納入機制審議",
-            "url": "https://www.cna.com.tw/news/ahel/202612280242.aspx",
-            "publishedAt": "2026-12-28T10:33:14.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "乳房腫塊3個月增大3倍　女子確診罕見葉狀瘤",
-            "url": "https://www.cna.com.tw/news/ahel/202612280239.aspx",
-            "publishedAt": "2026-12-28T10:22:07.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "跨年夜北、東部防雨　明年元旦冷氣團南下各地轉冷",
-            "url": "https://www.cna.com.tw/news/ahel/202612280235.aspx",
-            "publishedAt": "2026-12-28T10:11:57.000Z",
+            "title": "林保署推陸域生態調查專業人員培訓及認證  首期免費",
+            "url": "https://www.cna.com.tw/news/ahel/202612290085.aspx",
+            "publishedAt": "2026-12-29T04:00:30.000Z",
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
@@ -1169,6 +1173,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-29T03:36:56.194Z"
+    "attemptedAt": "2026-12-29T09:58:02.873Z"
   }
 }
