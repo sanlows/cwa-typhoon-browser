@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T21:05:38.924Z",
+  "generatedAt": "2026-12-29T02:19:29.409Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-28T21:05:38.924Z",
-      "attemptedAt": "2026-12-28T21:05:37.185Z",
+      "checkedAt": "2026-12-29T02:19:28.795Z",
+      "attemptedAt": "2026-12-29T02:19:27.046Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-28T21:05:38.667Z",
-      "attemptedAt": "2026-12-28T21:05:37.206Z",
+      "checkedAt": "2026-12-29T02:19:29.409Z",
+      "attemptedAt": "2026-12-29T02:19:27.084Z",
       "data": {
         "items": [
           {
@@ -806,8 +806,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-28T21:05:38.415Z",
-      "attemptedAt": "2026-12-28T21:05:37.206Z",
+      "checkedAt": "2026-12-29T02:19:28.367Z",
+      "attemptedAt": "2026-12-29T02:19:27.085Z",
       "data": {
         "items": [
           {
@@ -1011,10 +1011,46 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-28T21:05:38.414Z",
-      "attemptedAt": "2026-12-28T21:05:37.207Z",
+      "checkedAt": "2026-12-29T02:19:28.364Z",
+      "attemptedAt": "2026-12-29T02:19:27.086Z",
       "data": {
         "items": [
+          {
+            "title": "115學年3所大專註冊率低於6成　台東專科35.48%最低",
+            "url": "https://www.cna.com.tw/news/ahel/202612290036.aspx",
+            "publishedAt": "2026-12-29T02:10:45.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺東縣"
+            ]
+          },
+          {
+            "title": "肺癌連4年登10大癌症榜首　113年近14萬人罹癌",
+            "url": "https://www.cna.com.tw/news/ahel/202612290034.aspx",
+            "publishedAt": "2026-12-29T02:01:40.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "116年育兒新制懶人包　產假14週、育兒假60天",
+            "url": "https://www.cna.com.tw/news/ahel/202612290023.aspx",
+            "publishedAt": "2026-12-29T00:53:16.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "吳德榮：跨年夜大台北、東部轉偶雨　元旦起冷空氣漸進式南下",
+            "url": "https://www.cna.com.tw/news/ahel/202612290019.aspx",
+            "publishedAt": "2026-12-29T00:31:07.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺北市"
+            ]
+          },
           {
             "title": "今彩539第115313期　頭獎2注中獎",
             "url": "https://www.cna.com.tw/news/ahel/202612280311.aspx",
@@ -1126,30 +1162,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "華航攜手米其林一星台菜　元旦起上線",
-            "url": "https://www.cna.com.tw/news/ahel/202612280185.aspx",
-            "publishedAt": "2026-12-28T08:42:09.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "4大AI平台議題覆蓋率　中央社全數拔得頭籌[影]",
-            "url": "https://www.cna.com.tw/news/ahel/202612280183.aspx",
-            "publishedAt": "2026-12-28T08:37:04.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台大年輕醫師不幸事件　院長院內信籲主管多一分理解",
-            "url": "https://www.cna.com.tw/news/ahel/202612280162.aspx",
-            "publishedAt": "2026-12-28T07:55:20.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1157,6 +1169,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-28T21:05:37.185Z"
+    "attemptedAt": "2026-12-29T02:19:27.045Z"
   }
 }
