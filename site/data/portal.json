@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T09:58:03.412Z",
+  "generatedAt": "2026-12-29T11:34:31.461Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-29T09:58:03.412Z",
-      "attemptedAt": "2026-12-29T09:58:02.873Z",
+      "checkedAt": "2026-12-29T11:34:30.717Z",
+      "attemptedAt": "2026-12-29T11:34:29.660Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-29T09:58:03.293Z",
-      "attemptedAt": "2026-12-29T09:58:02.901Z",
+      "checkedAt": "2026-12-29T11:34:31.461Z",
+      "attemptedAt": "2026-12-29T11:34:29.680Z",
       "data": {
         "items": [
           {
@@ -814,10 +814,70 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-29T09:58:03.050Z",
-      "attemptedAt": "2026-12-29T09:58:02.902Z",
+      "checkedAt": "2026-12-29T11:34:30.438Z",
+      "attemptedAt": "2026-12-29T11:34:29.680Z",
       "data": {
         "items": [
+          {
+            "title": "林保署台中分署將國產材融入林道治理　兼顧防災與生態通行",
+            "url": "https://www.cna.com.tw/news/aloc/202612290278.aspx",
+            "publishedAt": "2026-12-29T10:32:27.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺中市"
+            ]
+          },
+          {
+            "title": "台南將調高鄰長工作慰勞金　每年辦里長會報",
+            "url": "https://www.cna.com.tw/news/aloc/202612290255.aspx",
+            "publishedAt": "2026-12-29T09:46:38.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺南市"
+            ]
+          },
+          {
+            "title": "姚淑文卸任社會局長後出席市政會議　北市證實轉任市府顧問",
+            "url": "https://www.cna.com.tw/news/aloc/202612290254.aspx",
+            "publishedAt": "2026-12-29T09:43:36.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "臺北市"
+            ]
+          },
+          {
+            "title": "支持弱勢兒少運動　品牌捐南投家扶百雙鞋",
+            "url": "https://www.cna.com.tw/news/aloc/202612290247.aspx",
+            "publishedAt": "2026-12-29T09:24:21.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "南投縣"
+            ]
+          },
+          {
+            "title": "屏東原民館織色入文特展　看族服文化演變與傳承",
+            "url": "https://www.cna.com.tw/news/aloc/202612290227.aspx",
+            "publishedAt": "2026-12-29T09:07:37.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "屏東縣"
+            ]
+          },
+          {
+            "title": "高雄與八王子姊妹市20週年　日本生來台體驗寄宿家庭",
+            "url": "https://www.cna.com.tw/news/aloc/202612290226.aspx",
+            "publishedAt": "2026-12-29T09:04:35.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "高雄市"
+            ]
+          },
           {
             "title": "大安高工：116年合作社中午維持營業　但不賣零食",
             "url": "https://www.cna.com.tw/news/aloc/202612290218.aspx",
@@ -855,12 +915,14 @@
             "counties": []
           },
           {
-            "title": "國民運動中心委外將期滿　基市府收回閉館體檢",
+            "title": "國民運動中心委外將期滿　基隆市府收回閉館體檢",
             "url": "https://www.cna.com.tw/news/aloc/202612290201.aspx",
             "publishedAt": "2026-12-29T08:03:41.000Z",
             "source": "中央通訊社",
             "category": "地方",
-            "counties": []
+            "counties": [
+              "基隆市"
+            ]
           },
           {
             "title": "羊肉湯混雜報紙　宜蘭知名店家遭勒令限期改善",
@@ -939,72 +1001,6 @@
             "counties": [
               "高雄市"
             ]
-          },
-          {
-            "title": "高雄登革熱噴藥未預告惹議　衛生局：未來統一公告",
-            "url": "https://www.cna.com.tw/news/aloc/202612290160.aspx",
-            "publishedAt": "2026-12-29T06:45:14.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "跨年夜貓纜延長營運　兒童新樂園與紐西蘭同步倒數放煙火",
-            "url": "https://www.cna.com.tw/news/aloc/202612290158.aspx",
-            "publishedAt": "2026-12-29T06:42:10.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
-          },
-          {
-            "title": "桃園工地標示牌涉偽造建照號碼　建管處移送法辦",
-            "url": "https://www.cna.com.tw/news/aloc/202612290157.aspx",
-            "publishedAt": "2026-12-29T06:33:08.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "桃園市"
-            ]
-          },
-          {
-            "title": "綠營議員勸進選立委　張峻：考慮為花蓮再拚一次",
-            "url": "https://www.cna.com.tw/news/aloc/202612290154.aspx",
-            "publishedAt": "2026-12-29T06:30:01.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "花蓮縣"
-            ]
-          },
-          {
-            "title": "台中市育兒租金補貼  元旦起受理申請",
-            "url": "https://www.cna.com.tw/news/aloc/202612290144.aspx",
-            "publishedAt": "2026-12-29T06:11:40.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "臺中市"
-            ]
-          },
-          {
-            "title": "高雄市立委補選　賴瑞隆：尊重黨主席徵召",
-            "url": "https://www.cna.com.tw/news/aloc/202612290140.aspx",
-            "publishedAt": "2026-12-29T06:03:31.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "高雄市"
-            ]
-          },
-          {
-            "title": "上任首次市政會議　賴瑞隆要求團隊提未來願景",
-            "url": "https://www.cna.com.tw/news/aloc/202612290139.aspx",
-            "publishedAt": "2026-12-29T06:02:29.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": []
           }
         ]
       }
@@ -1013,10 +1009,77 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-29T09:58:03.051Z",
-      "attemptedAt": "2026-12-29T09:58:02.903Z",
+      "checkedAt": "2026-12-29T11:34:30.386Z",
+      "attemptedAt": "2026-12-29T11:34:29.681Z",
       "data": {
         "items": [
+          {
+            "title": "海關9幼犬徵寄養家庭　桃園至雲林可申請、須有獨立庭院",
+            "url": "https://www.cna.com.tw/news/ahel/202612290273.aspx",
+            "publishedAt": "2026-12-29T10:24:17.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "桃園市",
+              "雲林縣"
+            ]
+          },
+          {
+            "title": "台鐵新自強號出軌　陳世凱：交通部擬成立小組檢討改善",
+            "url": "https://www.cna.com.tw/news/ahel/202612290270.aspx",
+            "publishedAt": "2026-12-29T10:17:10.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "大學碩博班註冊掛零　招生人數少、業界薪水高是主因",
+            "url": "https://www.cna.com.tw/news/ahel/202612290260.aspx",
+            "publishedAt": "2026-12-29T09:55:49.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "老福機構評鑑週期延長為6年　評鑑指標減至60項",
+            "url": "https://www.cna.com.tw/news/ahel/202612290257.aspx",
+            "publishedAt": "2026-12-29T09:52:43.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "因應成本壓力　路易莎30日起飲品、餐食等調漲約3%",
+            "url": "https://www.cna.com.tw/news/ahel/202612290252.aspx",
+            "publishedAt": "2026-12-29T09:37:32.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "桃機旅運量上看5100萬人次　陳世凱期許三航廈明年耶誕啟用",
+            "url": "https://www.cna.com.tw/news/ahel/202612290249.aspx",
+            "publishedAt": "2026-12-29T09:29:25.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "元旦連假冷氣團南下低溫探11度　下週再迎另一波冷空氣",
+            "url": "https://www.cna.com.tw/news/ahel/202612290245.aspx",
+            "publishedAt": "2026-12-29T09:17:15.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "7大學註冊率100%　老牌私校就學穩定率表現亮眼",
+            "url": "https://www.cna.com.tw/news/ahel/202612290225.aspx",
+            "publishedAt": "2026-12-29T09:00:33.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "M痘Ib型不只性接觸傳播　密切皮膚接觸共用汙染寢具恐感染",
             "url": "https://www.cna.com.tw/news/ahel/202612290207.aspx",
@@ -1066,106 +1129,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "法務部啟動三大執法機制　嚴防非洲豬瘟防疫破口",
-            "url": "https://www.cna.com.tw/news/ahel/202612290162.aspx",
-            "publishedAt": "2026-12-29T06:53:19.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "中華郵政連2年獲利破百億　員工獎金最高可領4.4個月",
-            "url": "https://www.cna.com.tw/news/ahel/202612290159.aspx",
-            "publishedAt": "2026-12-29T06:43:12.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "台東專科學校註冊率僅3成　教部：拓展生源不停辦",
-            "url": "https://www.cna.com.tw/news/ahel/202612290150.aspx",
-            "publishedAt": "2026-12-29T06:20:53.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "臺東縣"
-            ]
-          },
-          {
-            "title": "秘魯進口藍莓發現不得檢出農藥　全數退運銷毀",
-            "url": "https://www.cna.com.tw/news/ahel/202612290132.aspx",
-            "publishedAt": "2026-12-29T05:49:15.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "全面禁廚餘養豬　116年元旦起連3天檢警環農聯合稽查",
-            "url": "https://www.cna.com.tw/news/ahel/202612290130.aspx",
-            "publishedAt": "2026-12-29T05:41:10.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "勞保紓困貸款受理至1/4  已逾14萬件申貸",
-            "url": "https://www.cna.com.tw/news/ahel/202612290126.aspx",
-            "publishedAt": "2026-12-29T05:37:02.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "新北捷運跨年不打烊　12/31連續營運42小時",
-            "url": "https://www.cna.com.tw/news/ahel/202612290122.aspx",
-            "publishedAt": "2026-12-29T05:31:53.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "新北市"
-            ]
-          },
-          {
-            "title": "中華郵政推無人機智慧物流　116年30架分批投入9路線",
-            "url": "https://www.cna.com.tw/news/ahel/202612290117.aspx",
-            "publishedAt": "2026-12-29T05:23:43.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "攝護腺癌發生率超越肝癌  篩檢擬116年6縣市試辦",
-            "url": "https://www.cna.com.tw/news/ahel/202612290104.aspx",
-            "publishedAt": "2026-12-29T04:54:11.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "私校工會：選校不能只看註冊率　還要注意財務、名額",
-            "url": "https://www.cna.com.tw/news/ahel/202612290097.aspx",
-            "publishedAt": "2026-12-29T04:36:56.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "工會指公幼薪資計算出錯　教育部：年底前將修正",
-            "url": "https://www.cna.com.tw/news/ahel/202612290087.aspx",
-            "publishedAt": "2026-12-29T04:06:34.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "林保署推陸域生態調查專業人員培訓及認證  首期免費",
-            "url": "https://www.cna.com.tw/news/ahel/202612290085.aspx",
-            "publishedAt": "2026-12-29T04:00:30.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1173,6 +1136,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-29T09:58:02.873Z"
+    "attemptedAt": "2026-12-29T11:34:29.659Z"
   }
 }
