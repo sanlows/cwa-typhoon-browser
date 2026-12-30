@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T15:02:13.807Z",
+  "generatedAt": "2026-12-30T19:25:08.595Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-30T15:02:13.807Z",
-      "attemptedAt": "2026-12-30T15:02:12.548Z",
+      "checkedAt": "2026-12-30T19:25:08.595Z",
+      "attemptedAt": "2026-12-30T19:25:08.063Z",
       "data": {
         "counties": [
           {
@@ -787,14 +787,22 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-30T15:02:13.598Z",
-      "attemptedAt": "2026-12-30T15:02:12.572Z",
+      "checkedAt": "2026-12-30T19:25:08.510Z",
+      "attemptedAt": "2026-12-30T19:25:08.087Z",
       "data": {
         "items": [
           {
-            "title": "12/30 16:27 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612301627",
-            "publishedAt": "2026-12-30T08:27:00.000Z",
+            "title": "12/31 02:25 發布濃霧特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612310225",
+            "publishedAt": "2026-12-30T18:25:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
+          {
+            "title": "12/30 22:54 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612302254",
+            "publishedAt": "2026-12-30T14:54:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -806,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-30T15:02:13.372Z",
-      "attemptedAt": "2026-12-30T15:02:12.573Z",
+      "checkedAt": "2026-12-30T19:25:08.254Z",
+      "attemptedAt": "2026-12-30T19:25:08.088Z",
       "data": {
         "items": [
           {
@@ -1007,8 +1015,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-30T15:02:13.371Z",
-      "attemptedAt": "2026-12-30T15:02:12.574Z",
+      "checkedAt": "2026-12-30T19:25:08.448Z",
+      "attemptedAt": "2026-12-30T19:25:08.089Z",
       "data": {
         "items": [
           {
@@ -1132,14 +1140,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "動保改革　農業部：加強飼主責任等5面向推動修法",
-            "url": "https://www.cna.com.tw/news/ahel/202612300200.aspx",
-            "publishedAt": "2026-12-30T08:19:35.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1147,6 +1147,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-30T15:02:12.547Z"
+    "attemptedAt": "2026-12-30T19:25:08.063Z"
   }
 }
