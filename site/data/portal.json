@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T21:15:01.328Z",
+  "generatedAt": "2026-12-31T00:38:01.914Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-30T21:15:00.690Z",
-      "attemptedAt": "2026-12-30T21:14:59.825Z",
+      "checkedAt": "2026-12-31T00:38:01.914Z",
+      "attemptedAt": "2026-12-31T00:37:59.655Z",
       "data": {
         "counties": [
           {
@@ -787,22 +787,30 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-30T21:15:01.328Z",
-      "attemptedAt": "2026-12-30T21:14:59.852Z",
+      "checkedAt": "2026-12-31T00:38:01.685Z",
+      "attemptedAt": "2026-12-31T00:37:59.690Z",
       "data": {
         "items": [
           {
-            "title": "12/31 04:27 發布陸上強風特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612310427",
-            "publishedAt": "2026-12-30T20:27:00.000Z",
+            "title": "12/31 05:44 發布第 084 號顯著有感地震報告",
+            "url": "https://www.cwa.gov.tw/V8/C/E/EQ/EQ115084-1231-054119.html?T=202612310544",
+            "publishedAt": "2026-12-30T21:44:51.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
           },
           {
-            "title": "12/31 04:10 發布濃霧特報",
-            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612310410",
-            "publishedAt": "2026-12-30T20:10:00.000Z",
+            "title": "12/31 05:05 發布濃霧特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W27.html?T=202612310505",
+            "publishedAt": "2026-12-30T21:05:00.000Z",
+            "source": "中央氣象署",
+            "category": "官方發布／解除",
+            "counties": []
+          },
+          {
+            "title": "12/31 04:27 發布陸上強風特報",
+            "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612310427",
+            "publishedAt": "2026-12-30T20:27:00.000Z",
             "source": "中央氣象署",
             "category": "官方發布／解除",
             "counties": []
@@ -814,8 +822,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-30T21:15:00.458Z",
-      "attemptedAt": "2026-12-30T21:14:59.854Z",
+      "checkedAt": "2026-12-31T00:38:00.617Z",
+      "attemptedAt": "2026-12-31T00:37:59.691Z",
       "data": {
         "items": [
           {
@@ -1015,10 +1023,20 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-30T21:15:00.470Z",
-      "attemptedAt": "2026-12-30T21:14:59.855Z",
+      "checkedAt": "2026-12-31T00:38:00.616Z",
+      "attemptedAt": "2026-12-31T00:37:59.692Z",
       "data": {
         "items": [
+          {
+            "title": "宜蘭規模4.2地震  最大震度4級",
+            "url": "https://www.cna.com.tw/news/ahel/202612310015.aspx",
+            "publishedAt": "2026-12-30T21:49:54.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "宜蘭縣"
+            ]
+          },
           {
             "title": "今彩539第115315期　頭獎2注中獎",
             "url": "https://www.cna.com.tw/news/ahel/202612300312.aspx",
@@ -1132,14 +1150,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "A肝疫苗公費接種將滿10年　羅一鈞：9歲以下零A肝",
-            "url": "https://www.cna.com.tw/news/ahel/202612300201.aspx",
-            "publishedAt": "2026-12-30T08:19:37.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1147,6 +1157,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-30T21:14:59.824Z"
+    "attemptedAt": "2026-12-31T00:37:59.655Z"
   }
 }
