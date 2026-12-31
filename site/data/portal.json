@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T07:53:35.859Z",
+  "generatedAt": "2026-12-31T08:39:58.451Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-31T07:53:35.859Z",
-      "attemptedAt": "2026-12-31T07:53:34.570Z",
+      "checkedAt": "2026-12-31T08:39:58.253Z",
+      "attemptedAt": "2026-12-31T08:39:56.745Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-31T07:53:35.201Z",
-      "attemptedAt": "2026-12-31T07:53:34.598Z",
+      "checkedAt": "2026-12-31T08:39:58.451Z",
+      "attemptedAt": "2026-12-31T08:39:56.778Z",
       "data": {
         "items": [
           {
@@ -814,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-31T07:53:34.873Z",
-      "attemptedAt": "2026-12-31T07:53:34.599Z",
+      "checkedAt": "2026-12-31T08:39:57.767Z",
+      "attemptedAt": "2026-12-31T08:39:56.779Z",
       "data": {
         "items": [
           {
@@ -1000,10 +1000,44 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-31T07:53:34.876Z",
-      "attemptedAt": "2026-12-31T07:53:34.600Z",
+      "checkedAt": "2026-12-31T08:39:57.769Z",
+      "attemptedAt": "2026-12-31T08:39:56.780Z",
       "data": {
         "items": [
+          {
+            "title": "差點弄丟百萬元　台鐵：檢討改善解款作業流程",
+            "url": "https://www.cna.com.tw/news/ahel/202612310190.aspx",
+            "publishedAt": "2026-12-31T07:50:15.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "雲林事業廚餘處理費調整暫緩半年　縣府與南亞研商對策",
+            "url": "https://www.cna.com.tw/news/ahel/202612310187.aspx",
+            "publishedAt": "2026-12-31T07:46:09.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "雲林縣"
+            ]
+          },
+          {
+            "title": "個資外洩頻傳　消基會提6項建議籲企業負起責任",
+            "url": "https://www.cna.com.tw/news/ahel/202612310182.aspx",
+            "publishedAt": "2026-12-31T07:37:58.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
+          {
+            "title": "簡訊稱健保卡遭盜刷？健保署：假的別受騙",
+            "url": "https://www.cna.com.tw/news/ahel/202612310180.aspx",
+            "publishedAt": "2026-12-31T07:36:54.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": []
+          },
           {
             "title": "跨年留意低溫　國健署「暖心3招」保平安",
             "url": "https://www.cna.com.tw/news/ahel/202612310171.aspx",
@@ -1121,41 +1155,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "2027全台首道曙光現身花蓮馬西山　屏東龍磐公園平地最早",
-            "url": "https://www.cna.com.tw/news/ahel/202612310084.aspx",
-            "publishedAt": "2026-12-31T03:38:27.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": [
-              "屏東縣",
-              "花蓮縣"
-            ]
-          },
-          {
-            "title": "教育部預告修法將校事會議退場　延長調查減為1次",
-            "url": "https://www.cna.com.tw/news/ahel/202612310080.aspx",
-            "publishedAt": "2026-12-31T03:28:18.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "跨年活動嗨手臂高舉　中醫傳授肩痠輕揉3穴位",
-            "url": "https://www.cna.com.tw/news/ahel/202612310067.aspx",
-            "publishedAt": "2026-12-31T03:10:51.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
-          },
-          {
-            "title": "基捷2階報告送中央審議　麥金路案擬設4站",
-            "url": "https://www.cna.com.tw/news/ahel/202612310065.aspx",
-            "publishedAt": "2026-12-31T03:07:47.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1163,6 +1162,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-31T07:53:34.570Z"
+    "attemptedAt": "2026-12-31T08:39:56.744Z"
   }
 }
