@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T16:18:15.623Z",
+  "generatedAt": "2026-12-31T16:44:33.824Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2026-12-31T16:18:15.396Z",
-      "attemptedAt": "2026-12-31T16:18:13.764Z",
+      "checkedAt": "2026-12-31T16:44:33.824Z",
+      "attemptedAt": "2026-12-31T16:44:32.358Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2026-12-31T16:18:15.623Z",
-      "attemptedAt": "2026-12-31T16:18:13.802Z",
+      "checkedAt": "2026-12-31T16:44:33.777Z",
+      "attemptedAt": "2026-12-31T16:44:32.396Z",
       "data": {
         "items": [
           {
@@ -814,8 +814,8 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2026-12-31T16:18:14.919Z",
-      "attemptedAt": "2026-12-31T16:18:13.804Z",
+      "checkedAt": "2026-12-31T16:44:33.510Z",
+      "attemptedAt": "2026-12-31T16:44:32.397Z",
       "data": {
         "items": [
           {
@@ -992,10 +992,20 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2026-12-31T16:18:14.916Z",
-      "attemptedAt": "2026-12-31T16:18:13.805Z",
+      "checkedAt": "2026-12-31T16:44:33.508Z",
+      "attemptedAt": "2026-12-31T16:44:32.398Z",
       "data": {
         "items": [
+          {
+            "title": "台北101跨年煙火迎2027　五大章節點亮夜空",
+            "url": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
+            "publishedAt": "2026-12-31T16:09:08.000Z",
+            "source": "中央通訊社",
+            "category": "生活",
+            "counties": [
+              "臺北市"
+            ]
+          },
           {
             "title": "今彩539第115316期　頭獎1注中獎",
             "url": "https://www.cna.com.tw/news/ahel/202612310310.aspx",
@@ -1151,14 +1161,6 @@
             "source": "中央通訊社",
             "category": "生活",
             "counties": []
-          },
-          {
-            "title": "跨年留意低溫　國健署「暖心3招」保平安",
-            "url": "https://www.cna.com.tw/news/ahel/202612310171.aspx",
-            "publishedAt": "2026-12-31T07:15:34.000Z",
-            "source": "中央通訊社",
-            "category": "生活",
-            "counties": []
           }
         ]
       }
@@ -1166,6 +1168,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2026-12-31T16:18:13.764Z"
+    "attemptedAt": "2026-12-31T16:44:32.358Z"
   }
 }
