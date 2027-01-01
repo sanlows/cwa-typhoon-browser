@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T10:21:27.269Z",
+  "generatedAt": "2027-01-01T11:45:59.820Z",
   "sources": {
     "forecast": {
       "label": "中央氣象署 · 36 小時縣市預報",
       "url": "https://opendata.cwa.gov.tw/dataset/forecast/F-C0032-001",
       "status": "ok",
-      "checkedAt": "2027-01-01T10:21:27.269Z",
-      "attemptedAt": "2027-01-01T10:21:26.734Z",
+      "checkedAt": "2027-01-01T11:45:59.820Z",
+      "attemptedAt": "2027-01-01T11:45:58.869Z",
       "data": {
         "counties": [
           {
@@ -787,8 +787,8 @@
       "label": "中央氣象署 · 警報發布與解除",
       "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W21.html",
       "status": "ok",
-      "checkedAt": "2027-01-01T10:21:27.202Z",
-      "attemptedAt": "2027-01-01T10:21:26.758Z",
+      "checkedAt": "2027-01-01T11:45:59.737Z",
+      "attemptedAt": "2027-01-01T11:45:58.907Z",
       "data": {
         "items": [
           {
@@ -814,10 +814,20 @@
       "label": "中央通訊社 · 地方新聞",
       "url": "https://feeds.feedburner.com/rsscna/local",
       "status": "ok",
-      "checkedAt": "2027-01-01T10:21:26.909Z",
-      "attemptedAt": "2027-01-01T10:21:26.759Z",
+      "checkedAt": "2027-01-01T11:45:59.521Z",
+      "attemptedAt": "2027-01-01T11:45:58.908Z",
       "data": {
         "items": [
+          {
+            "title": "水庫光電板移置　高雄經發局：配合中央依法辦理",
+            "url": "https://www.cna.com.tw/news/aloc/202701010188.aspx",
+            "publishedAt": "2027-01-01T09:58:07.000Z",
+            "source": "中央通訊社",
+            "category": "地方",
+            "counties": [
+              "高雄市"
+            ]
+          },
           {
             "title": "永和氣爆消防員完成顱骨復原手術持續復健",
             "url": "https://www.cna.com.tw/news/aloc/202701010187.aspx",
@@ -977,16 +987,6 @@
             "counties": [
               "基隆市"
             ]
-          },
-          {
-            "title": "宜蘭元旦曙光音樂會眺龜山島　林國漳盼遊子返鄉",
-            "url": "https://www.cna.com.tw/news/aloc/202701010069.aspx",
-            "publishedAt": "2027-01-01T02:55:42.000Z",
-            "source": "中央通訊社",
-            "category": "地方",
-            "counties": [
-              "宜蘭縣"
-            ]
           }
         ]
       }
@@ -995,8 +995,8 @@
       "label": "中央通訊社 · 生活新聞",
       "url": "https://feeds.feedburner.com/rsscna/lifehealth",
       "status": "ok",
-      "checkedAt": "2027-01-01T10:21:26.911Z",
-      "attemptedAt": "2027-01-01T10:21:26.760Z",
+      "checkedAt": "2027-01-01T11:45:59.519Z",
+      "attemptedAt": "2027-01-01T11:45:58.909Z",
       "data": {
         "items": [
           {
@@ -1141,6 +1141,6 @@
   },
   "cycloneAttempt": {
     "status": "ok",
-    "attemptedAt": "2027-01-01T10:21:26.733Z"
+    "attemptedAt": "2027-01-01T11:45:58.869Z"
   }
 }
